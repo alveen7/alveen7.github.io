@@ -1,5 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import foto from '../assets/foto-alvin.jpg';
 import Dasar from '../layouts/Dasar.astro';
 import Ubin from '../components/Ubin.astro';
 import DaftarKarya from '../components/DaftarKarya.astro';
@@ -11,7 +13,6 @@ const terbaru = tampil('tulisan')
   ? (await getCollection('tulisan')).sort((a, b) => b.data.tanggal.valueOf() - a.data.tanggal.valueOf()).slice(0, 3)
   : [];
 
-// Isi contoh. Teks dan foto yang asli masuk di tiket 09.
 const topik = [
   { nama: 'AI praktis', slug: 'tulisan', isi: 'Cara memakai AI untuk pekerjaan kantor sehari-hari, langkah demi langkah.' },
   { nama: 'Komunikasi dan presentasi', slug: 'tulisan', isi: 'Menulis, bercerita, dan menyampaikan gagasan supaya dipahami.' },
@@ -24,9 +25,10 @@ const karya = tampil('karya')
 {penuh ? (
   <Dasar judul="Alvin · AI praktis untuk pekerja kantor">
     <section class="pembuka">
-      <div class="foto">Foto</div>
+      <Image class="foto" src={foto} alt="Alvin Jauhar" width={184} height={184} densities={[1, 2]} loading="eager" />
       <h1>AI praktis untuk pekerja kantor.</h1>
-      <p>Halo, saya Alvin. Saya menulis langkah yang bisa langsung dicoba di meja kerja.</p>
+      <p>Halo, saya Alvin, praktisi improvement kantoran. Di sini saya bagikan langkah pakai AI yang bisa langsung kita coba di meja kerja.</p>
+      {tampil('tentang') && <p><a href="/tentang/">Kenalan lebih lanjut</a></p>}
       {ikuti.length > 0 && (
         <p class="aksi">
           {ikuti.map((s, i) => <a class:list={['pil', { polos: i > 0 }]} href={s.href}>{i ? s.nama : `Ikuti di ${s.nama}`}</a>)}

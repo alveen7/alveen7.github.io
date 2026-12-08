@@ -126,3 +126,7 @@ aside { position: sticky; top: 80px; align-self: start; display: flex; flex-dire
   .baris:nth-of-type(even) .gambar { order: 0; }
   aside { position: static; }
 }
+
+/* Foto asli (Beranda dan Tentang). */
+.pembuka img.foto { display: block; height: auto; object-fit: cover; }
+.foto-tentang { display: block; width: 160px; height: 160px; margin: 0 auto 24px; border-radius: 50%; object-fit: cover; }

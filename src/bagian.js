@@ -3,10 +3,10 @@
 // Di pratinjau lokal (npm run dev) semua bagian selalu terlihat, supaya bisa dikerjakan dulu.
 const daftar = [
   // `sementara: true` berarti bagian itu belum punya halaman sendiri dan memakai halaman sementara.
-  // Untuk Beranda: website publik menampilkan "Segera hadir" sampai tiket 09 menghapus tanda ini.
-  { slug: '', nama: 'Beranda', tampil: true, sementara: true },
-  { slug: 'tentang', nama: 'Tentang', tampil: false, sementara: true },
-  { slug: 'tulisan', nama: 'Tulisan', tampil: false },
+  // Untuk Beranda: `sementara: true` membuat website publik menampilkan "Segera hadir".
+  { slug: '', nama: 'Beranda', tampil: true },
+  { slug: 'tentang', nama: 'Tentang', tampil: true },
+  { slug: 'tulisan', nama: 'Tulisan', tampil: true },
   { slug: 'karya', nama: 'Karya', tampil: false },
   { slug: 'investasi', nama: 'Investasi', tampil: false, sementara: true, pesan: 'Coming Soon' },
 ];

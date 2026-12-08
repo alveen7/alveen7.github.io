@@ -1,0 +1,35 @@
+---
+import { Image } from 'astro:assets';
+import Dasar from '../../layouts/Dasar.astro';
+import foto from '../../assets/foto-alvin.jpg';
+import { tampil } from '../../bagian.js';
+
+export function getStaticPaths() {
+  return tampil('tentang') ? [{ params: { x: undefined } }] : [];
+}
+---
+<Dasar judul="Tentang · Alvin Jauhar">
+  <div class="kepala">
+    <Image class="foto-tentang" src={foto} alt="Alvin Jauhar" width={160} height={160} densities={[1, 2]} />
+    <h1>Halo, saya Alvin Jauhar.</h1>
+  </div>
+  <div class="dua">
+    <div class="isi">
+      <p>Saya praktisi improvement kantoran yang pakai AI untuk kerja sehari-hari. Sejak 2008 saya bekerja di bidang mutu industri makanan dan minuman, mulai dari analis laboratorium. Sekarang saya memimpin satu seksi quality assurance.</p>
+      <h2>Yang saya kerjakan</h2>
+      <p>Kerja di bidang mutu itu dekat dengan dokumen, data, dan audit. Saya juga pernah mendampingi tim QCC/GKM (kelompok kecil yang memperbaiki proses kerja) memakai cara Kaizen dan Lean.</p>
+      <p>AI saya pakai untuk riset, menyusun slide, sampai membuat aplikasi kecil dengan bantuan AI (vibe coding).</p>
+      <h2>Sedikit latar belakang</h2>
+      <ul>
+        <li>S1 Kimia (Kimia Analitik), Universitas Brawijaya.</li>
+        <li>Juara 1 kompetisi GKM tingkat perusahaan, dua tahun berturut-turut.</li>
+        <li>Platinum di TKMPN (konvensi mutu nasional) untuk program digitalisasi mutu.</li>
+        <li>Praktisi Mengajar di Universitas Wisnuwardhana (2023) dan Universitas Brawijaya (2024).</li>
+        <li>Internal auditor FSSC 22000, ISO 22000, ISO 9001, dan Halal.</li>
+      </ul>
+      <h2>Isi website ini</h2>
+      <p>Saya membagikan yang sudah saya coba untuk kerjaan: prompt, langkah, dan contoh yang bisa kita tiru. Contohnya memakai data rekaan.</p>
+      <p>Tulisan di sini pendapat pribadi dan tidak mewakili tempat saya bekerja.</p>
+    </div>
+  </div>
+</Dasar>

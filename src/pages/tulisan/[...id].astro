@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import foto from '../../assets/foto-alvin.jpg';
 // Satu file untuk daftar tulisan (/tulisan/) dan tiap halaman tulisan (/tulisan/<nama-file>/).
 // Kalau bagian Tulisan belum tayang, tidak ada halaman yang dibangun.
 import { getCollection, render } from 'astro:content';
@@ -32,7 +34,7 @@ const formatTanggal = (tanggal) =>
         <p class="label"><a href="/tulisan/">Tulisan</a><span>{tulisan.data.kategori}</span></p>
         <h1>{tulisan.data.judul}</h1>
         <p class="penulis">
-          <span class="foto"></span>Alvin
+          <Image class="foto" src={foto} alt="" width={40} height={40} densities={[1, 2]} />Alvin
           <time datetime={tulisan.data.tanggal.toISOString().slice(0, 10)}>{formatTanggal(tulisan.data.tanggal)}</time>
         </p>
       </div>
