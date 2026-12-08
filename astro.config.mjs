@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-// Ganti `site` dengan domain sendiri di tiket 10.
+// Alamat publik website.
 export default defineConfig({
-  site: 'https://alveen7.github.io',
+  site: 'https://alvinjauhar.com',
 });
