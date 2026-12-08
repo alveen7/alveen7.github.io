@@ -1,10 +1,10 @@
 ---
 judul: Slide presentasi ke manajemen dibantu AI, mulainya dari outline
-tanggal: 2026-12-08
+tanggal: 2026-09-11
 kategori: Komunikasi dan presentasi
 ---
 
-September lalu saya presentasi project ke manajemen, dan visual slidenya saya buat pake AI. Isinya tetap dari riset. Hasilnya memuaskan dan project-nya accepted.
+Pada September 2026 saya presentasi project ke manajemen, dan visual slidenya saya buat pake AI. Isinya tetap dari riset. Hasilnya memuaskan dan project-nya accepted.
 
 ![Contoh slide rencana perbaikan berikutnya: roadmap tiga pabrik dan temuan survei](./slide/next-improvement.jpg)
 
