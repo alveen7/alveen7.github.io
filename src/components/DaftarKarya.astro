@@ -1,0 +1,14 @@
+---
+// Baris karya: nama, guna, dan tangkapan layar pertama. Dipakai di Beranda dan /karya/.
+import { Image } from 'astro:assets';
+
+const { daftar } = Astro.props;
+---
+{daftar.map(({ id, data }) => (
+  <a class="baris" href={`/karya/${id}/`}>
+    <div><h3>{data.judul}</h3><p>{data.ringkas}</p></div>
+    <div class="gambar">
+      <Image src={data.gambar[0].file} alt={data.gambar[0].alt} width={960} />
+    </div>
+  </a>
+))}

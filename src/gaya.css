@@ -69,6 +69,10 @@ a { color: inherit; }
 .baris h3 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.1; letter-spacing: -0.02em; }
 .baris p { margin-top: 10px; font-size: 19px; line-height: 1.4; color: var(--redup); }
 .gambar { aspect-ratio: 16/10; border-radius: 24px; background: var(--kartu); display: grid; place-items: center; font-size: 13px; color: var(--redup); }
+.gambar { overflow: hidden; }
+.gambar img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+.pengantar { max-width: 32em; margin-inline: auto; font-size: 19px; line-height: 1.5; color: var(--redup); }
+.pengantar.akhir { padding: 0 20px 72px; text-align: center; }
 .penutup { width: calc(100% - 40px); max-width: 1080px; margin: clamp(64px, 9vw, 112px) auto clamp(48px, 7vw, 88px); padding: clamp(36px, 6vw, 72px) 20px; border-radius: 32px; background: var(--gelap); color: #fff; text-align: center; }
 .penutup h2 { margin-bottom: 24px; font-size: clamp(28px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.025em; }
 footer { padding: 28px 20px; border-top: 1px solid var(--garis); text-align: center; font-size: 13px; color: var(--redup); }

@@ -1,0 +1,56 @@
+---
+// Satu file untuk daftar karya (/karya/) dan tiap halaman karya (/karya/<nama-file>/).
+// Kalau bagian Karya belum tayang, tidak ada halaman yang dibangun.
+// Sengaja tanpa unduhan dan tanpa tautan kode.
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Dasar from '../../layouts/Dasar.astro';
+import DaftarKarya from '../../components/DaftarKarya.astro';
+import { tampil } from '../../bagian.js';
+import { jenisKarya } from '../../jenis-karya.js';
+
+export async function getStaticPaths() {
+  if (!tampil('karya')) return [];
+  const daftar = (await getCollection('karya')).sort((a, b) => a.data.urutan - b.data.urutan);
+  return [
+    { params: { id: undefined }, props: { daftar } },
+    ...daftar.map((karya) => ({ params: { id: karya.id }, props: { daftar, karya } })),
+  ];
+}
+const { daftar, karya } = Astro.props;
+const { Content } = karya ? await render(karya) : {};
+const kelompok = Object.entries(jenisKarya)
+  .map(([jenis, nama]) => ({ nama, isi: daftar.filter((k) => k.data.jenis === jenis) }))
+  .filter((k) => k.isi.length > 0);
+---
+{karya ? (
+  <Dasar judul={karya.data.judul}>
+    <article>
+      <div class="kepala">
+        <p class="label"><a href="/karya/">Karya</a><span>{jenisKarya[karya.data.jenis]}</span></p>
+        <h1>{karya.data.judul}</h1>
+        <p class="pengantar">{karya.data.ringkas}</p>
+      </div>
+      <div class="dua">
+        <div class="isi">
+          {karya.data.gambar.map((g) => <Image src={g.file} alt={g.alt} width={1360} />)}
+          <Content />
+        </div>
+      </div>
+    </article>
+  </Dasar>
+) : (
+  <Dasar judul="Karya">
+    <div class="kepala">
+      <h1>Karya</h1>
+      <p class="pengantar">Alat-alat ini berawal dari hal yang mengganjal saat saya bekerja. Saya bayangkan dulu solusi yang saya mau, lalu saya bangun bersama AI.</p>
+    </div>
+    {kelompok.map((k) => (
+      <section class="pita">
+        <h2>{k.nama}</h2>
+        <DaftarKarya daftar={k.isi} />
+      </section>
+    ))}
+    <p class="pengantar akhir">Saya membawa masalah dan bayangan hasilnya. AI membantu menulis kodenya.</p>
+  </Dasar>
+)}

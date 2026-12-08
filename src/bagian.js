@@ -7,7 +7,7 @@ const daftar = [
   { slug: '', nama: 'Beranda', tampil: true, sementara: true },
   { slug: 'tentang', nama: 'Tentang', tampil: false, sementara: true },
   { slug: 'tulisan', nama: 'Tulisan', tampil: false },
-  { slug: 'karya', nama: 'Karya', tampil: false, sementara: true },
+  { slug: 'karya', nama: 'Karya', tampil: false },
   { slug: 'investasi', nama: 'Investasi', tampil: false, sementara: true },
 ];
 

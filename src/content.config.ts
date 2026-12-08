@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { kategori } from './kategori.js';
+import { jenisKarya } from './jenis-karya.js';
 
 // Satu file markdown di src/content/tulisan/ = satu tulisan.
 // Build gagal kalau judul, tanggal, atau kategori tidak ada.
@@ -14,4 +15,17 @@ const tulisan = defineCollection({
   }),
 });
 
-export const collections = { tulisan };
+// Satu file markdown di src/content/karya/ = satu karya. Tangkapan layar hanya boleh memakai data rekaan.
+const karya = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/karya' }),
+  schema: ({ image }) =>
+    z.object({
+      judul: z.string(),
+      jenis: z.enum(Object.keys(jenisKarya)),
+      urutan: z.number(),
+      ringkas: z.string(),
+      gambar: z.array(z.object({ file: image(), alt: z.string() })).min(1),
+    }),
+});
+
+export const collections = { tulisan, karya };
