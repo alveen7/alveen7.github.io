@@ -7,13 +7,13 @@ import { bagian } from '../bagian.js';
 export function getStaticPaths() {
   return bagian
     .filter((b) => b.slug && b.tampil && b.sementara)
-    .map((b) => ({ params: { bagian: b.slug }, props: { nama: b.nama } }));
+    .map((b) => ({ params: { bagian: b.slug }, props: { nama: b.nama, pesan: b.pesan } }));
 }
-const { nama } = Astro.props;
+const { nama, pesan = 'Isi contoh. Bagian ini belum diisi.' } = Astro.props;
 ---
 <Dasar judul={nama}>
   <div class="kepala"><h1>{nama}</h1></div>
   <div class="dua">
-    <div class="isi"><p>Isi contoh. Bagian ini belum diisi.</p></div>
+    <div class="isi"><p>{pesan}</p></div>
   </div>
 </Dasar>

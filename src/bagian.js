@@ -8,7 +8,7 @@ const daftar = [
   { slug: 'tentang', nama: 'Tentang', tampil: false, sementara: true },
   { slug: 'tulisan', nama: 'Tulisan', tampil: false },
   { slug: 'karya', nama: 'Karya', tampil: false },
-  { slug: 'investasi', nama: 'Investasi', tampil: false, sementara: true },
+  { slug: 'investasi', nama: 'Investasi', tampil: false, sementara: true, pesan: 'Coming Soon' },
 ];
 
 export const bagian = daftar.map((b) => ({ ...b, tampil: b.tampil || import.meta.env.DEV }));

@@ -38,7 +38,7 @@ const karya = tampil('karya')
         <h2>Mulai dari mana?</h2>
         <div class="topik">
           {topik.map((t) => (
-            <a href={`/${t.slug}/`}><h3>{t.nama}</h3><p>{t.isi}</p><span>Lihat tulisan</span></a>
+            <a href={`/${t.slug}/`}><h3>{t.nama}</h3><p>{t.isi}</p><span>{bagian.find((b) => b.slug === t.slug).pesan ?? 'Lihat tulisan'}</span></a>
           ))}
         </div>
       </section>
