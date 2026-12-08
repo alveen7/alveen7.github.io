@@ -1,0 +1,25 @@
+---
+// Halaman daftar tulisan: pilihan kategori di atas, lalu kartu tulisan.
+// Tanpa `aktif`, daftar berisi semua tulisan.
+import Dasar from '../layouts/Dasar.astro';
+import Ubin from './Ubin.astro';
+import { kategori, slugKategori } from '../kategori.js';
+
+const { daftar, aktif } = Astro.props;
+const pilihan = [
+  { nama: 'Semua', href: '/tulisan/' },
+  ...kategori.map((nama) => ({ nama, href: `/tulisan/kategori/${slugKategori(nama)}/` })),
+];
+const dipilih = aktif ?? 'Semua';
+---
+<Dasar judul={aktif ?? 'Tulisan'}>
+  <div class="kepala">
+    <h1>Tulisan</h1>
+    <nav class="saring" aria-label="Kategori tulisan">
+      {pilihan.map((p) => <a href={p.href} aria-current={p.nama === dipilih ? 'page' : undefined}>{p.nama}</a>)}
+    </nav>
+  </div>
+  <section class="pita">
+    {daftar.length > 0 ? <Ubin daftar={daftar} /> : <p class="kosong">Belum ada tulisan di kategori ini.</p>}
+  </section>
+</Dasar>

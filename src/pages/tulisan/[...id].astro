@@ -4,6 +4,7 @@
 import { getCollection, render } from 'astro:content';
 import Dasar from '../../layouts/Dasar.astro';
 import Ubin from '../../components/Ubin.astro';
+import DaftarTulisan from '../../components/DaftarTulisan.astro';
 import { tampil, ikuti } from '../../bagian.js';
 
 export async function getStaticPaths() {
@@ -65,10 +66,5 @@ const formatTanggal = (tanggal) =>
     )}
   </Dasar>
 ) : (
-  <Dasar judul="Tulisan">
-    <div class="kepala"><h1>Tulisan</h1></div>
-    <section class="pita">
-      <Ubin daftar={daftar} />
-    </section>
-  </Dasar>
+  <DaftarTulisan daftar={daftar} />
 )}

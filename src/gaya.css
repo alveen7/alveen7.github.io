@@ -83,6 +83,12 @@ footer { padding: 28px 20px; border-top: 1px solid var(--garis); text-align: cen
 .penulis .foto { width: 40px; height: 40px; border-radius: 50%; background: var(--kuning); }
 .penulis time { font-weight: 400; color: var(--redup); }
 
+/* Pilihan kategori di daftar tulisan */
+.saring { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.saring a { padding: 8px 18px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--garis); font-size: 15px; text-decoration: none; }
+.saring a[aria-current] { background: var(--ink); color: var(--latar); font-weight: 600; box-shadow: none; }
+.kosong { text-align: center; color: var(--redup); }
+
 /* Halaman baca: isi di kiri, daftar isi di kanan. Tanpa kolom kanan, isi pindah ke tengah. */
 .dua { max-width: 1080px; margin: 56px auto 72px; padding-inline: 20px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; }
 .dua:not(:has(aside)) { grid-template-columns: minmax(0, 680px); justify-content: center; }

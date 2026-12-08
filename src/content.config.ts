@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { kategori } from './kategori.js';
 
 // Satu file markdown di src/content/tulisan/ = satu tulisan.
 // Build gagal kalau judul, tanggal, atau kategori tidak ada.
@@ -9,7 +10,7 @@ const tulisan = defineCollection({
   schema: z.object({
     judul: z.string(),
     tanggal: z.coerce.date(),
-    kategori: z.string(),
+    kategori: z.enum(kategori),
   }),
 });
 
