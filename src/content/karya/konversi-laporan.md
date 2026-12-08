@@ -18,7 +18,7 @@ Laporan tahunan emiten bisa ratusan halaman, dan dokumen lain juga sering panjan
 
 ## Solusinya
 
-Alat ini mengubah dokumen menjadi file .md, yaitu teks polos yang ramah token (token adalah satuan teks yang dihitung AI). Yang bisa diolah bukan hanya laporan emiten, tapi juga PDF lain, Excel, dan CSV.
+Alat ini mengubah dokumen menjadi file .md, yaitu teks polos yang ramah token (token adalah satuan teks yang dihitung AI). Yang bisa diolah bukan hanya laporan emiten, tapi juga PDF lain, Word, Excel, dan CSV.
 
 PDF dipecah per 10 halaman, jadi AI cukup membuka bagian yang kita cari. PDF hasil scan belum bisa dibaca.
 
