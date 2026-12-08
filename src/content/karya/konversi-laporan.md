@@ -2,7 +2,7 @@
 judul: Konversi Laporan
 jenis: software
 urutan: 3
-ringkas: Mengubah laporan keuangan emiten menjadi teks ringkas yang hemat untuk dibaca AI.
+ringkas: Mengubah laporan emiten dan dokumen lain menjadi file .md yang ramah token untuk dianalisa AI.
 gambar:
   - file: ./gambar/konversi-menu.png
     alt: "Jendela hitam berisi tiga pilihan mode konversi"
@@ -14,12 +14,14 @@ gambar:
 
 ## Masalahnya
 
-Laporan tahunan emiten bisa ratusan halaman. Kalau semua diberikan ke AI, kuota cepat habis.
+Laporan tahunan emiten bisa ratusan halaman, dan dokumen lain juga sering panjang. Kalau semua diberikan ke AI apa adanya, kuota cepat habis.
 
 ## Solusinya
 
-Alat ini mengubah laporan menjadi teks ringkas dan memecahnya per bagian. AI cukup membuka bagian yang kita cari.
+Alat ini mengubah dokumen menjadi file .md, yaitu teks polos yang ramah token (token adalah satuan teks yang dihitung AI). Yang bisa diolah bukan hanya laporan emiten, tapi juga PDF lain, Excel, dan CSV.
+
+PDF dipecah per 10 halaman, jadi AI cukup membuka bagian yang kita cari. PDF hasil scan belum bisa dibaca.
 
 ## Untuk siapa
 
-Investor yang memakai AI untuk membaca laporan keuangan.
+Siapa saja yang memakai AI untuk menganalisa dokumen, termasuk investor yang membaca laporan keuangan.
