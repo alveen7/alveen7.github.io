@@ -6,6 +6,8 @@ ringkas: Mengubah laporan keuangan emiten menjadi teks ringkas yang hemat untuk 
 gambar:
   - file: ./gambar/konversi-menu.png
     alt: "Jendela hitam berisi tiga pilihan mode konversi"
+  - file: ./gambar/konversi-sumber.png
+    alt: "File Excel laporan keuangan sebelum dikonversi, dengan nama emiten diburamkan"
   - file: ./gambar/konversi-hasil.png
     alt: "Daftar file teks hasil konversi, dengan file indeks di paling atas"
 ---

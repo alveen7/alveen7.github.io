@@ -8,6 +8,10 @@ gambar:
     alt: "Layar periksa: daftar data rekaan yang akan diganti kode samaran"
   - file: ./gambar/masking-hasil.png
     alt: "Slide PowerPoint setelah nama dan kontak rekaan diganti kode samaran"
+  - file: ./gambar/masking-kamus.png
+    alt: "Halaman Kamus: daftar nama yang harus selalu disamarkan"
+  - file: ./gambar/masking-browser.png
+    alt: "Data Masking Tool terbuka sebagai satu file di browser"
 ---
 
 ## Masalahnya
