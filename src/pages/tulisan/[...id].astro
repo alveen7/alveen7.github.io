@@ -24,11 +24,14 @@ const { Content, headings = [] } = tulisan ? await render(tulisan) : {};
 // Daftar isi diambil dari subjudul (##) di file markdown.
 const daftarIsi = headings.filter((h) => h.depth === 2);
 const lain = daftar.filter((entri) => entri.id !== tulisan?.id).slice(0, 3);
+// Paragraf pembuka jadi deskripsi preview link.
+const pembuka = tulisan?.body?.split(/\r?\n\s*\r?\n/).map((p) => p.trim()).find((p) => p && !p.startsWith('!') && !p.startsWith('#'))?.replace(/[*_`]/g, '');
+const deskripsi = pembuka && pembuka.length > 160 ? pembuka.slice(0, 157) + '...' : pembuka;
 const formatTanggal = (tanggal) =>
   tanggal.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 {tulisan ? (
-  <Dasar judul={tulisan.data.judul}>
+  <Dasar judul={tulisan.data.judul} deskripsi={deskripsi} gambar={`/og/${tulisan.id}.png`}>
     <article>
       <div class="kepala">
         <p class="label"><a href="/tulisan/">Tulisan</a><span>{tulisan.data.kategori}</span></p>
