@@ -2,6 +2,7 @@
 judul: "Pakai AI sebagai tutor pribadi untuk belajar skill baru"
 tanggal: 2026-10-30
 kategori: AI praktis
+sampul: ./gambar/tutor-level.svg
 ---
 
 Dulu belajar berarti baca buku lalu praktek. Sekarang kita bisa minta AI buatkan kurikulum, roadmap, kuis, sampai evaluasinya.

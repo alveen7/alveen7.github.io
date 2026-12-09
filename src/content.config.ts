@@ -8,11 +8,14 @@ import { jenisKarya } from './jenis-karya.js';
 // Build gagal kalau judul, tanggal, atau kategori tidak ada.
 const tulisan = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/tulisan' }),
-  schema: z.object({
-    judul: z.string(),
-    tanggal: z.coerce.date(),
-    kategori: z.enum(kategori),
-  }),
+  schema: ({ image }) =>
+    z.object({
+      judul: z.string(),
+      tanggal: z.coerce.date(),
+      kategori: z.enum(kategori),
+      // Gambar dari isi tulisan yang paling mewakili; tampil di kartu daftar.
+      sampul: image().optional(),
+    }),
 });
 
 // Satu file markdown di src/content/karya/ = satu karya. Tangkapan layar hanya boleh memakai data rekaan.

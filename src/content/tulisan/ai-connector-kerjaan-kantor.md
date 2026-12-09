@@ -2,6 +2,7 @@
 judul: "AI connector bisa lebih dari sekadar cek jadwal rapat"
 tanggal: 2026-10-26
 kategori: AI praktis
+sampul: ./gambar/connector-banding.svg
 ---
 
 Coba hitung berapa kali dalam sehari kita copy teks dari satu aplikasi lalu paste ke aplikasi lain. Brief ada di Notion, desainnya di Canva, dan kita yang jadi kurir di tengah.

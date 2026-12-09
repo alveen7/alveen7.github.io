@@ -60,6 +60,8 @@ a { color: inherit; }
 .topik span { margin-top: auto; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 .ubin { grid-template-columns: repeat(3, 1fr); }
 .ubin a { display: flex; flex-direction: column; gap: 8px; min-height: 200px; padding: 28px; border-radius: 22px; background: var(--kartu); text-decoration: none; }
+.ubin .sampul { width: calc(100% + 56px); max-width: none; margin: -28px -28px 12px; aspect-ratio: 16/9; object-fit: cover; object-position: center top; background: #fff; border-bottom: 1px solid var(--garis); }
+.ubin a { overflow: hidden; }
 .ubin small { font-size: 12px; font-weight: 600; color: var(--redup); }
 .ubin h3 { font-size: 24px; line-height: 1.17; letter-spacing: -0.015em; }
 .ubin time { margin-top: auto; font-size: 14px; color: var(--redup); }
