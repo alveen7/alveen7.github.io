@@ -70,7 +70,7 @@ const kolom = [
   const KEY = 'kalkulator-pensiun';
   const awal = { age_now: '', age_retire: '', age_end: 85, capital: '', contrib: 0, contrib_g: 0, ret_pre: 6, ret_post: 5, infl: 4, spend: '', swr: 4 };
   // Data rekaan, hanya untuk mencoba.
-  const contoh = { age_now: 40, age_retire: 55, age_end: 85, capital: 200000000, contrib: 5000000, contrib_g: 3, ret_pre: 6, ret_post: 5, infl: 4, spend: 10000000, swr: 4 };
+  const contoh = { age_now: 40, age_retire: 55, age_end: 85, capital: 0, contrib: 5000000, contrib_g: 0, ret_pre: 6, ret_post: 5, infl: 4, spend: 10000000, swr: 4 };
   const kolom = () => document.querySelectorAll('#kalkulator [data-f]');
   const isi = (o) => kolom().forEach((x) => { x.value = o[x.dataset.f] ?? ''; });
   const baca = () => { const o = {}; kolom().forEach((x) => { o[x.dataset.f] = x.value === '' ? '' : Number(x.value); }); return o; };

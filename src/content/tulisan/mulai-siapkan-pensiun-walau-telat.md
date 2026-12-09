@@ -4,19 +4,41 @@ tanggal: 2026-12-09
 kategori: Investasi
 ---
 
-Di usia 40, saya dapat training soal persiapan pensiun. Dari training itu saya sadar: waktu kerja saya tinggal sekitar 15 tahun lagi.
+Di usia 40, saya dapat training soal persiapan pensiun. Saya masukkan angka-angka saya ke Kalkulator Pensiun, dan hasilnya bikin saya diam: waktu kerja tinggal sekitar 15 tahun, dan dananya jauh dari cukup.
 
-Tulisan ini cerita apa yang saya rasakan setelahnya, dan cara saya menghitung persiapannya.
+Tulisan ini cerita apa yang saya rasakan setelah itu, dan apa yang saya lakukan.
 
-**Singkatnya:** telat menyiapkan pensiun itu terasa berat, tapi menunda lagi jauh lebih berat. Kita mulai dari menghitung angkanya.
+**Intinya:** telat menyiapkan pensiun itu terasa berat, tapi menunda lagi jauh lebih berat. Kita mulai dari menghitung angkanya.
 
 ![Tiga pohon: ditanam 10 tahun lalu, 5 tahun lalu, dan sekarang](./gambar/pensiun-pohon.svg)
 
-## Saat angkanya muncul
+## Dulu, pensiun terasa jauh
 
-Reaksi pertama saya kaget, lalu cemas.
+Sebelum training itu, pensiun terasa masih lama. Rasanya ga perlu buru-buru dihitung.
 
-Selama ini pensiun terasa jauh. Begitu jadi angka, 15 tahun itu ternyata pendek banget. Pengeluaran bulanan, inflasi, dan dana yang harus ada: semuanya tiba-tiba terasa nyata. Pertanyaannya jadi sederhana dan menakutkan: dananya harus berapa?
+Training itu mengubah cara saya melihatnya. Pensiun bukan lagi perasaan "nanti saja". Ia jadi angka yang bisa dihitung hari ini.
+
+## Suatu hari, angkanya muncul
+
+Saya isi usia sekarang (40), usia pensiun (55), setoran bulanan, dan pengeluaran yang saya bayangkan setelah pensiun. Lalu kalkulator menampilkan lima angka.
+
+Angka saya sendiri tidak saya tulis di sini. Supaya sama dengan yang bisa kita coba bersama, saya pakai contoh rekaan. Rasa kagetnya sama.
+
+![Hasil Kalkulator Pensiun untuk contoh rekaan: kecukupan 27 persen](./gambar/pensiun-kalkulator.png)
+
+Contoh di atas: usia 40, pensiun 55, belum punya dana pensiun, setoran Rp5 juta per bulan, dan pengeluaran Rp10 juta per bulan dengan daya beli hari ini. Hasilnya:
+
+- **Target dana:** Rp5,4 miliar.
+- **Dana yang terkumpul saat pensiun:** sekitar Rp1,43 miliar.
+- **Kecukupan:** 27%. Artinya baru seperempat lebih sedikit dari yang dibutuhkan.
+- **Dana bertahan:** habis di usia sekitar 62.
+- **Setoran yang dibutuhkan:** sekitar Rp18,8 juta per bulan, bukan Rp5 juta.
+
+## Kaget, lalu cemas
+
+Reaksi pertama saya kaget, lalu cemas. Angka kecukupan yang kecil itu terasa seperti vonis.
+
+Pengeluaran bulanan, inflasi, dan dana yang harus ada: semuanya tiba-tiba terasa nyata. Pertanyaannya jadi sederhana dan menakutkan: dananya harus berapa, dan bagaimana mengejarnya?
 
 ## Bingung cari jalan keluar
 
@@ -24,7 +46,7 @@ Setelah cemas, saya mulai cari solusi. Saya sempat memikirkan bisnis sebagai jal
 
 Di situ saya merasa terjebak dan telat. Rasanya kesempatan terbaik sudah lewat.
 
-## Menerima, lalu paham soal pohon
+## Sampai akhirnya, saya terima
 
 Pelan-pelan, saya berhenti melawan kenyataan itu. Saya ga bisa memundurkan waktu 10 tahun, jadi saya terima dulu: saya memang telat.
 
@@ -32,11 +54,9 @@ Setelah menerima, baru muncul pencerahannya. Ada pepatah: waktu terbaik menanam 
 
 Pohonnya ga bisa ditanam di masa lalu. Tapi sekarang masih bisa ditanam, dan itu cukup untuk mulai.
 
-## Menghitung target dana
+## Sejak itu, saya cari tahu dari mana angkanya
 
-Pertama, kita perlu tahu dulu angka yang dikejar. Contoh di bawah ini rekaan, bukan kondisi saya.
-
-Misalnya kita ingin pengeluaran Rp10 juta per bulan setelah pensiun, dihitung dengan daya beli hari ini. Pensiunnya 15 tahun lagi. Caranya empat langkah:
+Pertama, saya mau paham dulu dari mana target Rp5,4 miliar itu. Ternyata hitungannya ada empat langkah:
 
 ![Empat langkah dari pengeluaran bulanan ke target dana](./gambar/pensiun-rumus.svg)
 
@@ -44,32 +64,32 @@ Hasilnya sekitar 25 kali pengeluaran tahunan saat pensiun. Angka pembaginya, 4% 
 
 Datanya dari pasar yang lain, jadi angka ini ga otomatis cocok untuk kita. Makanya di kalkulator, angka 4% bisa diubah.
 
-Hitungan saya juga tipis. Dengan return 5% setelah pensiun dan inflasi 4%, dana Rp5,4 miliar itu bertahan sekitar 29 tahun. Kalau tingkat penarikannya 3,5%, bertahan sekitar 34 tahun. Jadi kalau ingin lebih aman, targetnya bisa kita naikkan.
+Hitungan ini juga tipis. Dengan return 5% setelah pensiun dan inflasi 4%, dana Rp5,4 miliar bertahan sekitar 29 tahun. Kalau tingkat penarikannya 3,5%, bertahan sekitar 34 tahun. Jadi kalau ingin lebih aman, targetnya bisa kita naikkan.
 
 ## Seberapa besar bedanya mulai lebih awal
 
-Sekarang kita lihat berapa setoran per bulan untuk mengejar target Rp5,4 miliar tadi. Semua orang di tabel ini pensiun di tanggal yang sama, jadi targetnya sama. Bedanya hanya kapan mulai menabung. Return yang dipakai 6% per tahun (alasannya di bagian asumsi), dan modal awal nol.
+Lalu saya lihat apa bedanya kalau mulai lebih awal. Skenarionya sama dengan contoh di atas: setoran Rp5 juta per bulan, tetap, mulai dari nol. Semua orang di tabel ini pensiun di tanggal yang sama, jadi targetnya sama Rp5,4 miliar. Bedanya hanya kapan mulai menabung.
 
-| Mulai | Waktu menabung | Setoran per bulan |
-|---|---|---|
-| 10 tahun lalu (andai bisa) | 25 tahun | sekitar Rp8 juta |
-| 5 tahun lalu (andai bisa) | 20 tahun | sekitar Rp11,9 juta |
-| Sekarang | 15 tahun | sekitar Rp18,8 juta |
-| 5 tahun lagi | 10 tahun | sekitar Rp33,3 juta |
+| Mulai | Waktu menabung | Kecukupan dengan setoran Rp5 juta | Setoran yang dibutuhkan |
+|---|---|---|---|
+| 10 tahun lalu (andai bisa) | 25 tahun | 63% | sekitar Rp8 juta |
+| 5 tahun lalu (andai bisa) | 20 tahun | 42% | sekitar Rp11,9 juta |
+| Sekarang | 15 tahun | 27% | sekitar Rp18,8 juta |
+| 5 tahun lagi | 10 tahun | 15% | sekitar Rp33,3 juta |
 
 ![Grafik batang setoran per bulan menurut waktu mulai menabung](./gambar/pensiun-batang.svg)
 
-Mulai 10 tahun lebih awal, setoran bulanannya lebih dari dua kali lebih ringan. Sebabnya compounding: hasil investasi ikut menghasilkan lagi, dan waktu yang bekerja paling banyak.
+Mulai 10 tahun lebih awal, setoran yang dibutuhkan lebih dari dua kali lebih ringan. Sebabnya compounding: hasil investasi ikut menghasilkan lagi, dan waktu yang bekerja paling banyak.
 
-Grafik berikut menunjukkan hal yang sama dari sisi lain. Kali ini setorannya dibuat sama, Rp10 juta per bulan. Yang mulai 10 tahun lalu punya sekitar Rp7,3 miliar saat pensiun. Yang mulai sekarang hanya sekitar Rp3,2 miliar.
+Grafik berikut menunjukkan hal yang sama dari sisi lain, dengan setoran Rp5 juta per bulan. Yang mulai 10 tahun lalu punya sekitar Rp3,6 miliar saat pensiun. Yang mulai sekarang sekitar Rp1,6 miliar.
 
-![Grafik saldo: setoran Rp10 juta per bulan, mulai 10 tahun lalu lawan mulai sekarang](./gambar/pensiun-garis.svg)
+![Grafik saldo: setoran Rp5 juta per bulan, mulai 10 tahun lalu lawan mulai sekarang](./gambar/pensiun-garis.svg)
 
-Baris "Sekarang" di tabel memang berat, tapi masih mungkin dikejar. Baris "5 tahun lagi" yang bikin saya ga mau menunda lagi.
+Baris "Sekarang" memang berat, tapi masih mungkin dikejar. Baris "5 tahun lagi" yang bikin saya ga mau menunda lagi.
 
 ## Kalau angkanya terasa berat
 
-Kalau setoran Rp18,8 juta per bulan terasa berat, itu wajar. Tapi setoran bukan satu-satunya tuas. Ada empat hal yang bisa kita geser:
+Kalau setoran Rp18,8 juta per bulan terasa berat, itu wajar. Tapi setoran bukan satu-satunya tuas. Ada empat hal yang bisa kita geser, dan semuanya bisa dicoba di kalkulator:
 
 ![Perbandingan setoran per bulan setelah menggeser tuas satu per satu dan gabungannya](./gambar/pensiun-tuas.svg)
 
@@ -82,11 +102,9 @@ Satu tuas saja jarang cukup. Tapi kalau digabung, angkanya jauh lebih manusiawi.
 
 ## Cek angka kita sendiri
 
-Saya membuat Kalkulator Pensiun supaya semua hitungan di atas bisa dicoba dengan angka masing-masing. Kita isi usia, usia pensiun, modal, setoran, pengeluaran, dan asumsi. Hasilnya langsung muncul beserta grafik saldo per usia.
+Semua angka di atas keluar dari [Kalkulator Pensiun](/karya/kalkulator-pensiun/#kalkulator). Kita isi usia, usia pensiun, modal, setoran, pengeluaran, dan asumsi. Hasilnya langsung muncul beserta grafik saldo per usia.
 
-![Tampilan Kalkulator Pensiun dengan data rekaan](./gambar/pensiun-kalkulator.png)
-
-[Coba Kalkulator Pensiun](/karya/kalkulator-pensiun/#kalkulator). Semua hitungan jalan di browser kita, dan tidak ada data yang dikirim ke mana pun. Kalau bingung mengisi, klik "Isi contoh" dulu.
+Semua hitungan jalan di browser kita, dan tidak ada data yang dikirim ke mana pun. Kalau bingung mengisi, klik "Isi contoh" dulu. Isinya sama dengan contoh di tulisan ini.
 
 ## Asumsi yang saya pakai
 
@@ -115,5 +133,5 @@ Kalau hasilnya terasa berat, tarik napas dulu. Saya juga begitu. Setelah itu kit
 - Kemenkeu (DJPPR), [materi pemasaran SR025](https://media.kemenkeu.go.id/getmedia/1b127fad-f85c-4aa1-be4a-8976f9a7b2b9/SR025-Slide-Marketing.pdf), penawaran 21 Agustus sampai 16 September 2026: kupon 6,80% (3 tahun) dan 6,90% (5 tahun), PPh final 10%. Contoh ini bukan rekomendasi membeli produk tertentu.
 - William P. Bengen, "Determining Withdrawal Rates Using Historical Data", Journal of Financial Planning, Oktober 1994.
 - Cooley, Hubbard, dan Walz, "Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable", AAII Journal, Februari 1998 (dikenal sebagai Trinity Study).
-- Contoh hitungan dibuat 9 Desember 2026 dengan rumus Kalkulator Pensiun. Asumsi: modal awal nol (kecuali dinyatakan lain), setoran tetap (kecuali dinyatakan lain), return 6%, inflasi 4%, penarikan 4%, return setelah pensiun 5%, pensiun 15 tahun lagi. Lama dana bertahan (29 dan 34 tahun) dihitung dengan rumus yang sama.
+- Semua angka contoh dibuat 9 Desember 2026 dengan Kalkulator Pensiun dan rekaan, bukan kondisi penulis. Asumsi: usia 40, pensiun 55, modal awal nol (kecuali dinyatakan lain), setoran Rp5 juta per bulan tetap (kecuali dinyatakan lain), pengeluaran Rp10 juta per bulan, return 6%, return setelah pensiun 5%, inflasi 4%, penarikan 4%.
 - Tulisan ini berbagi pengalaman dan cara menghitung. Ini bukan saran investasi, dan bukan ajakan membeli atau menjual produk apa pun.
