@@ -4,7 +4,9 @@ tanggal: 2026-12-09
 kategori: Investasi
 ---
 
-Di usia 40, saya dapat training soal persiapan pensiun. Saya masukkan angka-angka saya ke Kalkulator Pensiun, dan hasilnya bikin saya diam: waktu kerja tinggal sekitar 15 tahun, dan dananya jauh dari cukup.
+Di usia 40, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasi edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?
+
+Saya masukkan angka-angka saya ke Kalkulator Pensiun, dan hasilnya bikin saya diam: waktu kerja tinggal sekitar 15 tahun, dan dananya jauh dari cukup.
 
 Tulisan ini cerita apa yang saya rasakan setelah itu, dan apa yang saya lakukan.
 
@@ -22,7 +24,7 @@ Training itu mengubah cara saya melihatnya. Pensiun bukan lagi perasaan "nanti s
 
 Saya isi usia sekarang (40), usia pensiun (55), setoran bulanan, dan pengeluaran yang saya bayangkan setelah pensiun. Lalu kalkulator menampilkan lima angka.
 
-Angka saya sendiri tidak saya tulis di sini. Supaya sama dengan yang bisa kita coba bersama, saya pakai contoh rekaan. Rasa kagetnya sama.
+Angka saya sendiri tidak saya tulis di sini. Supaya sama dengan yang bisa kita coba bersama, saya pakai data dummy.
 
 ![Hasil Kalkulator Pensiun untuk contoh rekaan: kecukupan 27 persen](./gambar/pensiun-kalkulator.png)
 
@@ -36,7 +38,7 @@ Contoh di atas: usia 40, pensiun 55, belum punya dana pensiun, setoran Rp5 juta 
 
 ## Kaget, lalu cemas
 
-Reaksi pertama saya kaget, lalu cemas. Angka kecukupan yang kecil itu terasa seperti vonis.
+Reaksi pertama saya kaget, lalu cemas. "Gila, ntar pas pensiun gmn?"
 
 Pengeluaran bulanan, inflasi, dan dana yang harus ada: semuanya tiba-tiba terasa nyata. Pertanyaannya jadi sederhana dan menakutkan: dananya harus berapa, dan bagaimana mengejarnya?
 
@@ -46,11 +48,13 @@ Setelah cemas, saya mulai cari solusi. Saya sempat memikirkan bisnis sebagai jal
 
 Di situ saya merasa terjebak dan telat. Rasanya kesempatan terbaik sudah lewat.
 
-## Sampai akhirnya, saya terima
+## Sampai akhirnya, acceptance!
 
 Pelan-pelan, saya berhenti melawan kenyataan itu. Saya ga bisa memundurkan waktu 10 tahun, jadi saya terima dulu: saya memang telat.
 
-Setelah menerima, baru muncul pencerahannya. Ada pepatah: waktu terbaik menanam pohon adalah 20 tahun lalu, dan waktu terbaik kedua adalah sekarang. Buat saya versinya 10 tahun lalu.
+Setelah menerima, baru muncul pencerahannya. Ada pepatah: waktu terbaik menanam pohon adalah 10 tahun lalu, dan waktu terbaik kedua adalah sekarang.
+
+Saya harus mulai investasi!
 
 Pohonnya ga bisa ditanam di masa lalu. Tapi sekarang masih bisa ditanam, dan itu cukup untuk mulai.
 
@@ -68,7 +72,7 @@ Hitungan ini juga tipis. Dengan return 5% setelah pensiun dan inflasi 4%, dana R
 
 ## Seberapa besar bedanya mulai lebih awal
 
-Lalu saya lihat apa bedanya kalau mulai lebih awal. Skenarionya sama dengan contoh di atas: setoran Rp5 juta per bulan, tetap, mulai dari nol. Semua orang di tabel ini pensiun di tanggal yang sama, jadi targetnya sama Rp5,4 miliar. Bedanya hanya kapan mulai menabung.
+Lalu saya lihat apa bedanya kalau saya mulai investasi lebih awal. Skenarionya sama dengan contoh di atas: setoran Rp5 juta per bulan, tetap, mulai dari nol. Semua orang di tabel ini pensiun di tanggal yang sama, jadi targetnya sama Rp5,4 miliar. Bedanya hanya kapan mulai investasi.
 
 | Mulai | Waktu menabung | Kecukupan dengan setoran Rp5 juta | Setoran yang dibutuhkan |
 |---|---|---|---|
@@ -81,6 +85,8 @@ Lalu saya lihat apa bedanya kalau mulai lebih awal. Skenarionya sama dengan cont
 
 Mulai 10 tahun lebih awal, setoran yang dibutuhkan lebih dari dua kali lebih ringan. Sebabnya compounding: hasil investasi ikut menghasilkan lagi, dan waktu yang bekerja paling banyak.
 
+Karenanya Warren Buffett, yang baru wafat 1 Desember kemarin, sering menyebut compounding sebagai kunci kekayaannya.
+
 Grafik berikut menunjukkan hal yang sama dari sisi lain, dengan setoran Rp5 juta per bulan. Yang mulai 10 tahun lalu punya sekitar Rp3,6 miliar saat pensiun. Yang mulai sekarang sekitar Rp1,6 miliar.
 
 ![Grafik saldo: setoran Rp5 juta per bulan, mulai 10 tahun lalu lawan mulai sekarang](./gambar/pensiun-garis.svg)
@@ -89,7 +95,7 @@ Baris "Sekarang" memang berat, tapi masih mungkin dikejar. Baris "5 tahun lagi" 
 
 ## Kalau angkanya terasa berat
 
-Kalau setoran Rp18,8 juta per bulan terasa berat, itu wajar. Tapi setoran bukan satu-satunya tuas. Ada empat hal yang bisa kita geser, dan semuanya bisa dicoba di kalkulator:
+Kalau setoran Rp18,8 juta per bulan terasa berat, itu wajar. Tapi setoran bukan satu-satunya faktor. Ada empat hal yang bisa kita geser, dan semuanya bisa dicoba di kalkulator:
 
 ![Perbandingan setoran per bulan setelah menggeser tuas satu per satu dan gabungannya](./gambar/pensiun-tuas.svg)
 
@@ -98,7 +104,7 @@ Kalau setoran Rp18,8 juta per bulan terasa berat, itu wajar. Tapi setoran bukan 
 - **Setoran naik tiap tahun.** Mulai lebih kecil lalu naik 5% per tahun, setoran awal sekitar Rp13,8 juta. Ini cocok kalau gaji kita juga naik.
 - **Modal awal.** Kalau sudah ada Rp200 juta, setoran jadi sekitar Rp17,2 juta.
 
-Satu tuas saja jarang cukup. Tapi kalau digabung, angkanya jauh lebih manusiawi. Ini hanya contoh kombinasi, dan kita bebas memilih sendiri. Contoh di grafik: pengeluaran Rp8 juta, setoran naik 5% per tahun, modal Rp200 juta, dan pensiun 3 tahun lebih lambat. Setoran awalnya sekitar Rp7,8 juta.
+Satu faktor saja jarang cukup. Tapi kalau digabung, angkanya jauh lebih manusiawi. Ini hanya contoh kombinasi, dan kita bebas memilih sendiri. Contoh di grafik: pengeluaran Rp8 juta, setoran naik 5% per tahun, modal Rp200 juta, dan pensiun 3 tahun lebih lambat. Setoran awalnya sekitar Rp7,8 juta.
 
 ## Cek angka kita sendiri
 
