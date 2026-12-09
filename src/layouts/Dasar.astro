@@ -33,7 +33,11 @@ const aktif = (slug) => (slug ? jalur.startsWith(`/${slug}/`) : jalur === '/');
           <a href={b.slug ? `/${b.slug}/` : '/'} aria-current={aktif(b.slug) ? 'page' : undefined}>{b.nama}</a>
         ))}
       </nav>
-      {ikuti[0] && <a class="pil" href={ikuti[0].href}>Ikuti di {ikuti[0].nama}</a>}
+      {ikuti.length > 0 && (
+        <div class="ikuti">
+          {ikuti.map((s, i) => <a class:list={['pil', { polos: i > 0 }]} href={s.href}>{i ? s.nama : `Ikuti di ${s.nama}`}</a>)}
+        </div>
+      )}
     </header>
     <main id="isi">
       <slot />
