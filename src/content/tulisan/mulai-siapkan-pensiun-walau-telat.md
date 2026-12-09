@@ -7,7 +7,7 @@ sampulTeks: "Telat 10 tahun? *Masih bisa*"
 sampulIkon: pohon
 ---
 
-Di usia 40, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasi edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?
+Di usia akhir 30an, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasi edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?
 
 Saya masukkan angka-angka saya ke Kalkulator Pensiun, dan hasilnya bikin saya diam: waktu kerja tinggal sekitar 15 tahun, dan dananya jauh dari cukup.
 
