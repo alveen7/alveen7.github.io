@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { kategori } from './kategori.js';
 import { jenisKarya } from './jenis-karya.js';
+import { ikon } from './ikon-sampul.js';
 
 // Satu file markdown di src/content/tulisan/ = satu tulisan.
 // Build gagal kalau judul, tanggal, atau kategori tidak ada.
@@ -15,9 +16,9 @@ const tulisan = defineCollection({
       kategori: z.enum(kategori),
       // Gambar dari isi tulisan yang paling mewakili; tampil di kartu daftar.
       sampul: image().optional(),
-      // Thumbnail buatan template: teks pendek (sorot satu kata dengan *...*) dan nama ikon dari src/ikon-sampul.js.
-      sampulTeks: z.string().optional(),
-      sampulIkon: z.string().optional(),
+      // Thumbnail wajib (standar artikel): teks pendek (sorot satu kata dengan *...*) dan nama ikon dari src/ikon-sampul.js.
+      sampulTeks: z.string(),
+      sampulIkon: z.enum(Object.keys(ikon)),
     }),
 });
 
