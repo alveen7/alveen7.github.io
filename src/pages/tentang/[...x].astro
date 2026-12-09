@@ -1,34 +1,21 @@
 ---
+// Isi halaman Tentang ada di src/halaman/tentang.md (salinan untuk diedit Alvin: Website Pribadi/Halaman/tentang.md).
 import { Image } from 'astro:assets';
 import Dasar from '../../layouts/Dasar.astro';
 import foto from '../../assets/foto-alvin.jpg';
 import { tampil } from '../../bagian.js';
+import { Content, frontmatter } from '../../halaman/tentang.md';
 
 export function getStaticPaths() {
   return tampil('tentang') ? [{ params: { x: undefined } }] : [];
 }
 ---
-<Dasar judul="Tentang · Alvin Jauhar">
+<Dasar judul={frontmatter.judulTab}>
   <div class="kepala">
     <Image class="foto-tentang" src={foto} alt="Alvin Jauhar" width={160} height={160} densities={[1, 2]} />
-    <h1>Halo, saya Alvin Jauhar.</h1>
+    <h1>{frontmatter.judul}</h1>
   </div>
   <div class="dua">
-    <div class="isi">
-      <p>Saya praktisi improvement kantoran yang pakai AI untuk kerja sehari-hari. Sejak 2008 saya bekerja di bidang mutu industri makanan dan minuman, mulai dari analis laboratorium. Sekarang saya memimpin satu seksi quality assurance.</p>
-      <h2>Yang saya kerjakan</h2>
-      <p>Kerja di bidang mutu itu dekat dengan dokumen, data, dan audit. Saya juga pernah mendampingi tim QCC/GKM (kelompok kecil yang memperbaiki proses kerja) memakai cara Kaizen dan Lean.</p>
-      <p>AI saya pakai untuk riset, menyusun slide, sampai membuat aplikasi kecil dengan bantuan AI (vibe coding).</p>
-      <h2>Sedikit latar belakang</h2>
-      <ul>
-        <li>S1 Kimia (Kimia Analitik), Universitas Brawijaya.</li>
-        <li>Pemenang kompetisi GKM tingkat perusahaan dua tahun berturut-turut, dan Platinum di TKMPN (konvensi mutu nasional) untuk program digitalisasi mutu.</li>
-        <li>Praktisi Mengajar di Universitas Wisnuwardhana (2023) dan Universitas Brawijaya (2024).</li>
-        <li>Internal auditor FSSC 22000, ISO 22000, ISO 9001, dan Halal.</li>
-      </ul>
-      <h2>Tentang website ini</h2>
-      <p>Di sini saya bagikan apa yang sudah saya coba, lengkap dengan prompt, langkah, dan contohnya, supaya kita bisa langsung mencobanya.</p>
-      <p>Tulisan di sini pendapat pribadi saya, bukan sikap tempat saya bekerja.</p>
-    </div>
+    <div class="isi"><Content /></div>
   </div>
 </Dasar>
