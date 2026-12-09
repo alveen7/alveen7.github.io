@@ -18,7 +18,7 @@ Saat membahas pensiun, saya sering berhenti di pertanyaan yang sama: dana yang d
 Kalkulator di atas menghitung lima hal:
 
 - dana yang terkumpul saat pensiun,
-- target dana, memakai prinsip FIRE (penarikan aman per tahun),
+- target dana, dari pengeluaran bulanan dan tingkat penarikan aman per tahun,
 - persen kecukupan rencana,
 - sampai usia berapa dana bertahan,
 - setoran per bulan yang dibutuhkan untuk mencapai target.
