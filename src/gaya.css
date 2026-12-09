@@ -118,6 +118,11 @@ aside { position: sticky; top: 80px; align-self: start; display: flex; flex-dire
 .kotak h2 { margin-bottom: 12px; font-size: 19px; line-height: 1.2; letter-spacing: -0.01em; }
 .kotak ol { padding-left: 1.2em; font-size: 15px; line-height: 1.45; }
 .kotak li + li { margin-top: 8px; }
+.bagikan .tombol { display: flex; flex-wrap: wrap; gap: 8px; }
+.bagikan .pil { margin: 0; border: 0; padding: 8px 16px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.bagikan .pil[hidden] { display: none; }
+.bagikan .status { margin-top: 10px; font-size: 14px; color: var(--redup); overflow-wrap: anywhere; }
+.bagikan .status:empty { display: none; }
 .kotak.warna { background: var(--kuning); color: var(--tinta); }
 .kotak.warna .pil { padding: 8px 16px; font-size: 15px; background: var(--tinta); color: #fff; }
 .kotak.warna .pil.polos { background: none; color: inherit; }

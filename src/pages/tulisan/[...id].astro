@@ -7,6 +7,7 @@ import { getCollection, render } from 'astro:content';
 import Dasar from '../../layouts/Dasar.astro';
 import Ubin from '../../components/Ubin.astro';
 import DaftarTulisan from '../../components/DaftarTulisan.astro';
+import Bagikan from '../../components/Bagikan.astro';
 import { tampil, ikuti } from '../../bagian.js';
 
 export async function getStaticPaths() {
@@ -43,24 +44,23 @@ const formatTanggal = (tanggal) =>
       </div>
       <div class="dua">
         <div class="isi"><Content /></div>
-        {(daftarIsi.length > 0 || ikuti.length > 0) && (
-          <aside>
-            {daftarIsi.length > 0 && (
-              <nav class="kotak" aria-label="Daftar isi">
-                <h2>Di tulisan ini</h2>
-                <ol>
-                  {daftarIsi.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
-                </ol>
-              </nav>
-            )}
-            {ikuti.length > 0 && (
-              <div class="kotak warna">
-                <h2>Ikuti tulisan harian saya</h2>
-                {ikuti.map((s, i) => <a class:list={['pil', { polos: i > 0 }]} href={s.href}>{s.nama}</a>)}
-              </div>
-            )}
-          </aside>
-        )}
+        <aside>
+          <Bagikan judul={tulisan.data.judul} alamat={new URL(`/tulisan/${tulisan.id}/`, Astro.site).href} />
+          {daftarIsi.length > 0 && (
+            <nav class="kotak" aria-label="Daftar isi">
+              <h2>Di tulisan ini</h2>
+              <ol>
+                {daftarIsi.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+              </ol>
+            </nav>
+          )}
+          {ikuti.length > 0 && (
+            <div class="kotak warna">
+              <h2>Ikuti tulisan harian saya</h2>
+              {ikuti.map((s, i) => <a class:list={['pil', { polos: i > 0 }]} href={s.href}>{s.nama}</a>)}
+            </div>
+          )}
+        </aside>
       </div>
     </article>
     {lain.length > 0 && (

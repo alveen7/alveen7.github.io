@@ -1,0 +1,41 @@
+---
+// Tombol bagikan di setiap tulisan (standar artikel). Link biasa, tanpa skrip pihak ketiga.
+// Tombol "Bagikan..." memakai menu bagikan bawaan HP dan hanya muncul kalau browser mendukung.
+const { judul, alamat } = Astro.props;
+const url = encodeURIComponent(alamat);
+const teks = encodeURIComponent(`${judul}\n${alamat}`);
+const tujuan = [
+  { nama: 'WhatsApp', href: `https://wa.me/?text=${teks}` },
+  { nama: 'Threads', href: `https://www.threads.com/intent/post?text=${teks}` },
+  { nama: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${url}` },
+  { nama: 'X', href: `https://x.com/intent/post?text=${encodeURIComponent(judul)}&url=${url}` },
+];
+---
+<div class="kotak bagikan" data-judul={judul} data-alamat={alamat}>
+  <h2>Bagikan tulisan ini</h2>
+  <div class="tombol">
+    <button type="button" class="pil polos asli" hidden>Bagikan...</button>
+    {tujuan.map((t) => <a class="pil polos" href={t.href} target="_blank" rel="noopener noreferrer">{t.nama}</a>)}
+    <button type="button" class="pil polos salin">Salin link</button>
+  </div>
+  <p class="status" role="status" aria-live="polite"></p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.bagikan').forEach((kotak) => {
+    const { judul = '', alamat = location.href } = kotak.dataset;
+    const status = kotak.querySelector<HTMLElement>('.status')!;
+    const asli = kotak.querySelector<HTMLButtonElement>('.asli')!;
+    if (navigator.share) {
+      asli.hidden = false;
+      asli.addEventListener('click', () => navigator.share({ title: judul, url: alamat }).catch(() => {}));
+    }
+    kotak.querySelector('.salin')!.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(alamat);
+        status.textContent = 'Link sudah disalin.';
+      } catch {
+        status.textContent = alamat;
+      }
+    });
+  });
+</script>
