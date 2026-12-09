@@ -3,6 +3,8 @@ judul: "Menanam pohon pensiun: yang terbaik 10 tahun lalu, yang kedua sekarang"
 tanggal: 2026-12-09
 kategori: Investasi
 sampul: ./gambar/pensiun-pohon.svg
+sampulTeks: "Telat 10 tahun? *Masih bisa*"
+sampulIkon: pohon
 ---
 
 Di usia 40, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasi edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?

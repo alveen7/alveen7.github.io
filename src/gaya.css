@@ -62,6 +62,10 @@ a { color: inherit; }
 .ubin a { display: flex; flex-direction: column; gap: 8px; min-height: 200px; padding: 28px; border-radius: 22px; background: var(--kartu); text-decoration: none; }
 .ubin .sampul { width: calc(100% + 56px); max-width: none; margin: -28px -28px 12px; aspect-ratio: 16/9; object-fit: cover; object-position: center top; background: #fff; border-bottom: 1px solid var(--garis); }
 .ubin a { overflow: hidden; }
+.ubin div.sampul { display: flex; align-items: flex-end; justify-content: space-between; gap: 4%; padding: 7% 8%; box-sizing: border-box; border-bottom: 0; container-type: inline-size; }
+.sampul p { margin: 0; max-width: 70%; color: var(--tinta); font-size: 9.6cqw; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+.sampul mark { padding: 0 0.08em; background: linear-gradient(transparent 52%, #fff 52%, #fff 92%, transparent 92%); color: var(--tinta); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.sampul svg { flex: none; width: 22%; height: auto; }
 .ubin small { font-size: 12px; font-weight: 600; color: var(--redup); }
 .ubin h3 { font-size: 24px; line-height: 1.17; letter-spacing: -0.015em; }
 .ubin time { margin-top: auto; font-size: 14px; color: var(--redup); }

@@ -3,6 +3,8 @@ judul: "Rapikan data Excel dengan Claude, tapi jangan biarkan dia langsung menge
 tanggal: 2026-10-13
 kategori: AI praktis
 sampul: ./gambar/excel-masalah.svg
+sampulTeks: "Angka ini ternyata *teks*"
+sampulIkon: sel
 ---
 
 Bayangkan laporan bulanan sudah mau dikirim, lalu totalnya ga cocok dengan hitungan kita. Ditelusuri satu per satu, ternyata ada angka yang tersimpan sebagai teks.

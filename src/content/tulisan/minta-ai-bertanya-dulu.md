@@ -3,6 +3,8 @@ judul: "Sebelum minta jawaban, minta AI bertanya dulu"
 tanggal: 2026-12-02
 kategori: AI praktis
 sampul: ./gambar/tanya-banding.svg
+sampulTeks: "Biar AI yang *nanya* duluan"
+sampulIkon: tanya
 ---
 
 Kita ketik satu kalimat ke AI, jawabannya panjang tapi ga bisa dipake. Isinya umum banget.

@@ -1,0 +1,13 @@
+---
+// Thumbnail "satu janji": teks pendek besar + satu ikon, warna latar per kategori.
+// Isi dari frontmatter: sampulTeks (bungkus satu kata dengan *...* untuk sorotan) dan sampulIkon.
+import { ikon } from '../ikon-sampul.js';
+
+const { teks, nama, kategori } = Astro.props;
+const warna = { 'AI praktis': 'var(--kuning)', Investasi: 'var(--hijau)', 'Komunikasi dan presentasi': 'var(--ungu)' };
+const potongan = teks.split('*');
+---
+<div class="sampul" style={`background:${warna[kategori] ?? 'var(--abu)'}`} aria-hidden="true">
+  <p>{potongan.map((p, i) => (i % 2 ? <mark>{p}</mark> : p))}</p>
+  {ikon[nama] && <svg viewBox="0 0 64 64" set:html={ikon[nama]} />}
+</div>

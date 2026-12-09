@@ -1,5 +1,6 @@
 ---
 // Kisi kartu tulisan: sampul, kategori, judul, tanggal. Dipakai di Beranda, daftar, dan "Tulisan lain".
+import Sampul from './Sampul.astro';
 const { daftar } = Astro.props;
 const formatTanggal = (tanggal) =>
   tanggal.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -7,7 +8,7 @@ const formatTanggal = (tanggal) =>
 <div class="ubin">
   {daftar.map((entri) => (
     <a href={`/tulisan/${entri.id}/`}>
-      {entri.data.sampul && <img class="sampul" src={entri.data.sampul.src} alt="" loading="lazy" decoding="async" />}
+      {entri.data.sampulTeks ? <Sampul teks={entri.data.sampulTeks} nama={entri.data.sampulIkon} kategori={entri.data.kategori} /> : entri.data.sampul && <img class="sampul" src={entri.data.sampul.src} alt="" loading="lazy" decoding="async" />}
       <small>{entri.data.kategori}</small>
       <h3>{entri.data.judul}</h3>
       <time datetime={entri.data.tanggal.toISOString().slice(0, 10)}>{formatTanggal(entri.data.tanggal)}</time>

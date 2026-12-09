@@ -3,6 +3,8 @@ judul: "Ikut webinar berbahasa Inggris pakai Live translate di Google Translate"
 tanggal: 2026-12-08
 kategori: AI praktis
 sampul: ./gambar/translate-jeda.svg
+sampulTeks: "Webinar Inggris, *langsung paham*"
+sampulIkon: headphone
 ---
 
 Buat yang sering ikut webinar atau call vendor berbahasa Inggris, ada kabar yang lumayan berguna. Live translate di aplikasi Google Translate sekarang jalan pake model baru, namanya Gemini 4 Live Translate.

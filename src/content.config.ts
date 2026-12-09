@@ -15,6 +15,9 @@ const tulisan = defineCollection({
       kategori: z.enum(kategori),
       // Gambar dari isi tulisan yang paling mewakili; tampil di kartu daftar.
       sampul: image().optional(),
+      // Thumbnail buatan template: teks pendek (sorot satu kata dengan *...*) dan nama ikon dari src/ikon-sampul.js.
+      sampulTeks: z.string().optional(),
+      sampulIkon: z.string().optional(),
     }),
 });
 

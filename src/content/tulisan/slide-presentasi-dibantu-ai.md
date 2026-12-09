@@ -3,6 +3,8 @@ judul: Slide presentasi ke manajemen dibantu AI, mulainya dari outline
 tanggal: 2026-09-11
 kategori: Komunikasi dan presentasi
 sampul: ./slide/masalah.jpg
+sampulTeks: "Mulai dari *outline*, bukan slide"
+sampulIkon: outline
 ---
 
 Pada September 2026 saya presentasi project ke manajemen, dan visual slidenya saya buat pake AI. Isinya tetap dari riset. Hasilnya memuaskan dan project-nya accepted.
