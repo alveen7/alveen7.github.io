@@ -1,0 +1,153 @@
+---
+// Kalkulator pensiun. Semua hitungan jalan di browser pengunjung; tidak ada data yang dikirim.
+// Rumus sama dengan appscript "Kalkulator Pensiun" milik Alvin. Grafik digambar sendiri (SVG), tanpa pustaka luar.
+const kolom = [
+  ['age_now', 'Usia sekarang'],
+  ['age_retire', 'Usia pensiun'],
+  ['age_end', 'Direncanakan sampai usia'],
+  ['capital', 'Modal investasi awal (Rp)'],
+  ['contrib', 'Setoran per bulan (Rp)'],
+  ['contrib_g', 'Kenaikan setoran per tahun (%)'],
+  ['ret_pre', 'Return sebelum pensiun per tahun (%)'],
+  ['ret_post', 'Return setelah pensiun per tahun (%)'],
+  ['infl', 'Inflasi per tahun (%)'],
+  ['spend', 'Pengeluaran bulanan saat pensiun, nilai hari ini (Rp)'],
+  ['swr', 'Penarikan aman per tahun (%)'],
+];
+---
+<section class="alat" id="kalkulator" aria-labelledby="alat-judul">
+  <div class="alat-kepala">
+    <h2 id="alat-judul">Simulasi pensiun</h2>
+    <div class="alat-aksi">
+      <button type="button" class="alat-tombol" id="isiContoh">Isi contoh</button>
+      <button type="button" class="alat-tombol" id="simpan">Simpan asumsi</button>
+    </div>
+  </div>
+  <p class="alat-hint">Nilai awal yang terisi adalah asumsi. Ubah sesuai kondisi kita. Hasilnya simulasi, bukan saran investasi. Data tidak dikirim ke mana pun; hitungan jalan di browser ini.</p>
+  <div class="alat-isian">
+    {kolom.map(([k, label]) => (
+      <div><label for={`rt_${k}`}>{label}</label><input id={`rt_${k}`} data-f={k} type="number" step="any" min="0" inputmode="decimal" /></div>
+    ))}
+  </div>
+  <div id="hasil" aria-live="polite"></div>
+  <div id="grafik"></div>
+  <p class="alat-hint" id="status" role="status"></p>
+</section>
+
+<style is:global>
+  .alat { max-width: 980px; margin: 48px auto 0; padding: 28px; border-radius: 24px; background: var(--abu); }
+  .alat-kepala { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .alat h2 { font-size: 28px; line-height: 1.15; letter-spacing: -0.02em; }
+  .alat-aksi { display: flex; gap: 8px; flex-wrap: wrap; }
+  .alat-tombol { padding: 8px 18px; border: 0; border-radius: 999px; background: none; color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: inset 0 0 0 1.5px currentColor; }
+  .alat-hint { margin-top: 12px; font-size: 15px; line-height: 1.45; color: var(--redup); }
+  .alat-isian { margin-top: 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px 16px; }
+  .alat label { display: block; margin: 12px 0 4px; font-size: 14px; font-weight: 600; }
+  .alat input { width: 100%; padding: 10px 12px; border: 1px solid var(--garis); border-radius: 12px; background: var(--latar); color: var(--ink); font: inherit; font-size: 16px; }
+  .alat #hasil .kosong, .alat #hasil .salah { margin-top: 20px; padding: 16px; border-radius: 14px; background: var(--latar); text-align: left; }
+  .alat #hasil .salah { background: var(--kuning); color: var(--tinta); }
+  .alat .kpis { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; font-variant-numeric: tabular-nums; }
+  .alat .kpi { padding: 14px 16px; border-radius: 14px; background: var(--latar); }
+  .alat .kpi small { display: block; font-size: 13px; line-height: 1.35; color: var(--redup); }
+  .alat .kpi b { display: block; margin: 2px 0; font-size: 22px; line-height: 1.2; }
+  .alat .kpi b.baik { color: #0a7a4f; }
+  .alat .kpi b.kurang { color: #b3261e; }
+  @media (prefers-color-scheme: dark) { .alat .kpi b.baik { color: #5fd3a0; } .alat .kpi b.kurang { color: #ff8a80; } }
+  .alat #grafik { margin-top: 16px; }
+  .alat #grafik svg { display: block; width: 100%; height: auto; }
+  .alat #grafik text { fill: var(--redup); font: 11px var(--sans); }
+  .alat .legenda { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 8px; font-size: 14px; color: var(--redup); }
+  .alat .legenda i { display: inline-block; width: 18px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 3px solid #4b3fe0; }
+  .alat .legenda i.t { border-top: 3px dashed #c23d3d; }
+  @media (max-width: 860px) { .alat { padding: 20px 16px; } }
+</style>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const rp = (n) => (!isFinite(n) ? '-' : (n < 0 ? '-' : '') + 'Rp' + new Intl.NumberFormat('id-ID').format(Math.round(Math.abs(n))));
+  const cp = (n) => Math.abs(n) >= 1e9 ? (n < 0 ? '-' : '') + 'Rp' + (Math.abs(n) / 1e9).toLocaleString('id-ID', { maximumFractionDigits: 2 }) + ' M' : rp(n);
+  const pc = (n, d = 1) => n.toLocaleString('id-ID', { maximumFractionDigits: d }) + '%';
+  const KEY = 'kalkulator-pensiun';
+  const awal = { age_now: '', age_retire: '', age_end: 85, capital: '', contrib: 0, contrib_g: 0, ret_pre: 8, ret_post: 5, infl: 4, spend: '', swr: 4 };
+  // Data rekaan, hanya untuk mencoba.
+  const contoh = { age_now: 40, age_retire: 55, age_end: 85, capital: 200000000, contrib: 5000000, contrib_g: 3, ret_pre: 8, ret_post: 5, infl: 4, spend: 10000000, swr: 4 };
+  const kolom = () => document.querySelectorAll('#kalkulator [data-f]');
+  const isi = (o) => kolom().forEach((x) => { x.value = o[x.dataset.f] ?? ''; });
+  const baca = () => { const o = {}; kolom().forEach((x) => { o[x.dataset.f] = x.value === '' ? '' : Number(x.value); }); return o; };
+  const tersimpan = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
+
+  // Simulasi bulanan: sebelum pensiun saldo tumbuh dan ditambah setoran; sesudahnya saldo tumbuh dan ditarik.
+  function sim(p, c) {
+    const yrs = p.age_retire - p.age_now, tot = p.age_end - p.age_now, inf = p.infl / 100;
+    const mp = Math.pow(1 + p.rpre / 100, 1 / 12) - 1, mq = Math.pow(1 + p.ret_post / 100, 1 / 12) - 1;
+    let bal = p.capital, sp = p.spend * Math.pow(1 + inf, yrs), atRet = null, dep = null;
+    const pts = [{ age: p.age_now, bal }];
+    for (let y = 0; y < tot; y++) {
+      const pre = y < yrs;
+      if (y === yrs) atRet = bal;
+      for (let m = 0; m < 12; m++) {
+        if (pre) bal = bal * (1 + mp) + c * Math.pow(1 + p.contrib_g / 100, y);
+        else { bal = bal * (1 + mq) - sp; if (bal < 0) { if (dep === null) dep = p.age_now + y + (m + 1) / 12; bal = 0; } }
+      }
+      if (!pre) sp *= 1 + inf;
+      pts.push({ age: p.age_now + y + 1, bal });
+    }
+    return { pts, atRet: atRet === null ? bal : atRet, dep };
+  }
+
+  function gambar(pts, target, ageRetire) {
+    const W = 640, H = 280, L = 88, R = 12, T = 12, B = 36;
+    const maxY = Math.max(target, ...pts.map((x) => x.bal)) * 1.05 || 1;
+    const x0 = pts[0].age, x1 = pts[pts.length - 1].age;
+    const X = (a) => L + (a - x0) / (x1 - x0) * (W - L - R);
+    const Y = (v) => T + (1 - v / maxY) * (H - T - B);
+    let s = '';
+    for (let i = 0; i <= 4; i++) {
+      const v = maxY * i / 4;
+      s += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" stroke-opacity=".12"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${cp(v)}</text>`;
+    }
+    const langkah = Math.max(1, Math.round((x1 - x0) / 6));
+    for (let a = x0; a <= x1; a += langkah) s += `<text x="${X(a)}" y="${H - 14}" text-anchor="middle">${a}</text>`;
+    s += `<text x="${(L + W - R) / 2}" y="${H - 1}" text-anchor="middle">Usia</text>`;
+    s += `<line x1="${X(ageRetire)}" x2="${X(ageRetire)}" y1="${T}" y2="${H - B}" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="2 4"/>`;
+    s += `<line x1="${L}" x2="${X(ageRetire)}" y1="${Y(target)}" y2="${Y(target)}" stroke="#c23d3d" stroke-width="2" stroke-dasharray="6 4"/>`;
+    s += `<polyline fill="none" stroke="#4b3fe0" stroke-width="2.5" stroke-linejoin="round" points="${pts.map((x) => `${X(x.age).toFixed(1)},${Y(x.bal).toFixed(1)}`).join(' ')}"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafik saldo investasi per usia, dengan garis target dana sampai usia pensiun">${s}</svg>
+      <div class="legenda"><span><i></i>Saldo</span><span><i class="t"></i>Target dana</span></div>`;
+  }
+
+  function hitung() {
+    const p = baca(), out = $('hasil'), g = $('grafik');
+    g.innerHTML = '';
+    if (p.age_now === '' || p.age_retire === '' || p.age_end === '' || p.capital === '' || p.spend === '') {
+      out.innerHTML = '<div class="kosong">Isi usia sekarang, usia pensiun, modal awal, dan pengeluaran bulanan untuk melihat hasil. Mau lihat dulu cara kerjanya? Klik "Isi contoh".</div>';
+      return;
+    }
+    if (!(p.age_retire > p.age_now) || !(p.age_end > p.age_retire)) {
+      out.innerHTML = '<div class="salah">Usia pensiun harus lebih besar dari usia sekarang, dan usia perencanaan harus lebih besar dari usia pensiun.</div>';
+      return;
+    }
+    p.rpre = p.ret_pre || 0; p.contrib = p.contrib || 0; p.contrib_g = p.contrib_g || 0; p.swr = p.swr || 4; p.infl = p.infl || 0; p.ret_post = p.ret_post || 0;
+    const yrs = p.age_retire - p.age_now, f = Math.pow(1 + p.infl / 100, yrs);
+    const base = sim(p, p.contrib), A = sim(p, 0).atRet, F1 = sim(p, 1).atRet - A;
+    const target = p.spend * f * 12 / (p.swr / 100), gap = target - base.atRet;
+    const need = F1 > 0 ? Math.max(0, (target - A) / F1) : 0, pct = target ? base.atRet / target * 100 : 0, dep = base.dep;
+    out.innerHTML = `<div class="kpis">
+      <div class="kpi"><small>Dana saat pensiun (usia ${p.age_retire})</small><b>${cp(base.atRet)}</b><small>Setara ${cp(base.atRet / f)} nilai hari ini</small></div>
+      <div class="kpi"><small>Target dana (penarikan ${pc(p.swr)}/tahun)</small><b>${cp(target)}</b><small>Pengeluaran ${cp(p.spend * f)}/bulan saat pensiun</small></div>
+      <div class="kpi"><small>Kecukupan</small><b class="${pct >= 100 ? 'baik' : 'kurang'}">${pc(pct, 0)}</b><small>${gap > 0 ? 'Kurang ' + cp(gap) : 'Surplus ' + cp(-gap)}</small></div>
+      <div class="kpi"><small>Dana bertahan</small><b class="${dep === null ? 'baik' : 'kurang'}">${dep === null ? 'Sampai usia ' + p.age_end : 'Habis usia ' + dep.toFixed(1)}</b><small>Return ${pc(p.ret_post)}, inflasi ${pc(p.infl)}</small></div>
+      <div class="kpi"><small>Setoran bulanan untuk capai target</small><b>${cp(need)}</b><small>${need > p.contrib ? 'Selisih ' + cp(need - p.contrib) + ' dari setoran saat ini' : 'Setoran saat ini sudah cukup'}</small></div></div>`;
+    g.innerHTML = gambar(base.pts, target, p.age_retire);
+  }
+
+  isi({ ...awal, ...tersimpan() });
+  if (location.hash === '#contoh') isi(contoh);
+  kolom().forEach((x) => { x.oninput = x.onchange = hitung; });
+  $('isiContoh').onclick = () => { isi(contoh); hitung(); $('status').textContent = 'Contoh terisi. Semua angka rekaan.'; };
+  $('simpan').onclick = () => {
+    try { localStorage.setItem(KEY, JSON.stringify(baca())); $('status').textContent = 'Asumsi tersimpan di browser ini saja.'; }
+    catch { $('status').textContent = 'Browser menolak menyimpan. Izinkan penyimpanan situs, lalu coba lagi.'; }
+  };
+  hitung();
+</script>

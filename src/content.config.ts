@@ -24,6 +24,8 @@ const karya = defineCollection({
       jenis: z.enum(Object.keys(jenisKarya)),
       urutan: z.number(),
       ringkas: z.string(),
+      // Nama alat yang berjalan langsung di halaman karya (lihat ALAT di pages/karya).
+      alat: z.enum(['kalkulator-pensiun']).optional(),
       gambar: z.array(z.object({ file: image(), alt: z.string() })).min(1),
     }),
 });

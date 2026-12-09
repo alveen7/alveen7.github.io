@@ -2,10 +2,12 @@
 // Satu file untuk daftar karya (/karya/) dan tiap halaman karya (/karya/<nama-file>/).
 // Kalau bagian Karya belum tayang, tidak ada halaman yang dibangun.
 // Sengaja tanpa unduhan dan tanpa tautan kode.
+// Karya dengan `alat` di file markdown menjalankan alatnya langsung di halaman (hitungan di browser pengunjung).
 import { getCollection, render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Dasar from '../../layouts/Dasar.astro';
 import DaftarKarya from '../../components/DaftarKarya.astro';
+import KalkulatorPensiun from '../../components/KalkulatorPensiun.astro';
 import { tampil } from '../../bagian.js';
 import { jenisKarya } from '../../jenis-karya.js';
 
@@ -31,9 +33,10 @@ const kelompok = Object.entries(jenisKarya)
         <h1>{karya.data.judul}</h1>
         <p class="pengantar">{karya.data.ringkas}</p>
       </div>
+      {karya.data.alat === 'kalkulator-pensiun' && <KalkulatorPensiun />}
       <div class="dua">
         <div class="isi">
-          {karya.data.gambar.map((g) => <Image src={g.file} alt={g.alt} width={1360} />)}
+          {!karya.data.alat && karya.data.gambar.map((g) => <Image src={g.file} alt={g.alt} width={1360} />)}
           <Content />
         </div>
       </div>
