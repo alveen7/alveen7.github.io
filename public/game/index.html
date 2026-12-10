@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crimson Trail: Cara Main</title>
+<meta name="description" content="Crimson Trail: game tebak siapa yang berbohong, dimainkan dari HP. Cara main dalam satu halaman.">
+<meta property="og:title" content="Crimson Trail: Cara Main">
+<meta property="og:description" content="Satu pengkhianat bersembunyi di antara kalian. Baca cara mainnya dalam 2 menit.">
+<meta property="og:image" content="https://crimson.alvinjauhar.com/img/kantor-startup/cover.jpg">
+<meta property="og:url" content="https://alvinjauhar.com/game/">
+<meta name="theme-color" content="#0a0e0d">
+<style>
+  :root {
+    --bg: #0a0e0d; --kartu: #121816; --garis: #2a3330;
+    --teks: #ece3d0; --redup: #b5ab98; --amber: #e3ad52; --crimson: #b3122f; --crimson-gelap: #6e0d1d; --teal: #4f8f86;
+    --serif: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  body { font-family: var(--sans); color: var(--teks); font-size: 16px; line-height: 1.5; }
+  .lembar { max-width: 960px; margin: 0 auto; }
+  strong { color: #fff4dc; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; margin: 0; line-height: 1.2; }
+  .isi { padding: 0 16px; }
+  section { margin-bottom: 32px; }
+  .label { font-family: var(--sans); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--amber); font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(179,18,47,.8), transparent); }
+
+  /* Kepala */
+  .kepala { position: relative; min-height: 440px; display: flex; align-items: flex-end; }
+  .kepala > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .kepala .lapis { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,14,13,.1) 0%, rgba(10,14,13,.3) 40%, rgba(10,14,13,.92) 80%, var(--bg) 100%); }
+  .kepala .teks { position: relative; width: 100%; padding: 120px 16px 20px; text-align: center; }
+  .kepala .emblem { width: 72px; height: 72px; border-radius: 50%; box-shadow: 0 0 30px rgba(179,18,47,.75); margin-bottom: 10px; }
+  .kepala h1 { font-size: 44px; letter-spacing: .03em; text-shadow: 0 3px 14px #000; }
+  .kepala .sub { font-size: 18px; margin-top: 8px; }
+  .kepala .sub em { font-style: normal; color: var(--amber); }
+  .chip-baris { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .chip { border: 1px solid rgba(227,173,82,.45); background: rgba(18,24,22,.85); border-radius: 30px; padding: 5px 13px; font-size: 14px; font-weight: 600; }
+
+  .inti { background: linear-gradient(135deg, rgba(110,13,29,.45), rgba(18,24,22,.9)); border: 1px solid rgba(179,18,47,.6); border-radius: 14px; padding: 18px; font-size: 17px; }
+  .inti p { margin: 0 0 8px; }
+  .inti p:last-child { margin: 0; color: var(--redup); font-size: 15px; }
+
+  .menang { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .menang .kotak { background: var(--kartu); border: 1px solid var(--garis); border-radius: 14px; overflow: hidden; display: grid; grid-template-columns: 120px 1fr; }
+  .menang img { width: 100%; height: 100%; min-height: 110px; object-fit: cover; display: block; }
+  .menang .t { padding: 12px 14px; font-size: 15px; line-height: 1.4; }
+  .menang h3 { font-size: 20px; margin-bottom: 4px; }
+  .menang .warga h3 { color: #9fd3ca; }
+  .menang .khianat h3 { color: #ff9aa8; }
+  .menang .netral h3 { color: var(--amber); }
+  .menang .warga { border-left: 4px solid var(--teal); }
+  .menang .khianat { border-left: 4px solid var(--crimson); }
+  .menang .netral { border-left: 4px solid var(--amber); }
+
+  .alur { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 10px; padding-top: 8px; }
+  .langkah { background: var(--kartu); border: 1px solid var(--garis); border-radius: 14px; padding: 14px 10px; text-align: center; position: relative; }
+  .langkah .no { position: absolute; top: -12px; left: 10px; width: 28px; height: 28px; border-radius: 50%; background: var(--crimson-gelap); border: 1px solid var(--crimson); display: grid; place-items: center; font-family: var(--serif); font-weight: 700; font-size: 15px; color: #fff; }
+  .langkah img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(227,173,82,.45); margin-bottom: 6px; }
+  .langkah h3 { font-size: 18px; color: var(--amber); margin-bottom: 4px; }
+  .langkah p { margin: 0; font-size: 14px; line-height: 1.35; }
+  .ulang { margin-top: 14px; text-align: center; font-size: 15px; color: var(--redup); }
+  .ulang strong { color: var(--amber); }
+
+  .peran { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .p { display: flex; gap: 12px; align-items: center; background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 10px; }
+  .p img { width: 60px; height: 72px; object-fit: cover; object-position: center 20%; border-radius: 8px; flex: none; }
+  .p h3 { font-size: 17px; margin-bottom: 2px; }
+  .p p { margin: 0; font-size: 14.5px; line-height: 1.35; color: var(--redup); }
+  .p.khianat { border-color: rgba(179,18,47,.7); }
+  .p.khianat h3 { color: #ff9aa8; }
+  .p.netral h3 { color: var(--amber); }
+  .p .fn { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); opacity: .85; margin-bottom: 2px; }
+  .baru { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .b { background: rgba(227,173,82,.08); border: 1px solid rgba(227,173,82,.4); border-radius: 12px; padding: 12px 14px; font-size: 15px; line-height: 1.4; }
+  .b strong { display: block; color: var(--amber); font-size: 16px; margin-bottom: 2px; }
+  .catatan { margin-top: 10px; font-size: 14px; color: var(--redup); text-align: center; }
+
+  .kunci { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .k { display: flex; gap: 12px; align-items: center; background: var(--kartu); border: 1px solid var(--garis); border-left: 4px solid var(--crimson); border-radius: 12px; padding: 12px; }
+  .k img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid rgba(227,173,82,.4); }
+  .k p { margin: 0; font-size: 15px; line-height: 1.4; }
+
+  .rahasia { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .r { background: rgba(79,143,134,.12); border: 1px solid rgba(79,143,134,.45); border-radius: 12px; padding: 12px 14px; font-size: 15px; line-height: 1.4; }
+  .r strong { display: block; color: #9fd3ca; font-size: 16px; margin-bottom: 2px; }
+
+  .kaki { padding: 24px 16px 40px; text-align: center; background: linear-gradient(180deg, transparent, rgba(110,13,29,.35)); }
+  .kaki .ajak { font-family: var(--serif); font-style: italic; color: var(--redup); font-size: 17px; margin-bottom: 14px; }
+  .kaki a.tombol { display: inline-block; font-size: 18px; font-weight: 700; color: var(--bg); background: var(--amber); text-decoration: none; border-radius: 40px; padding: 12px 28px; }
+  .kaki a.tombol:hover { background: #f0c070; }
+  .kaki a.tombol:focus-visible { outline: 2px solid #fff4dc; outline-offset: 3px; }
+  .aksi { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 8px 16px 28px; }
+  .aksi a { display: inline-block; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 40px; padding: 11px 22px; }
+  .aksi a.utama { color: var(--bg); background: var(--amber); }
+  .aksi a.utama:hover { background: #f0c070; }
+  .aksi a.kedua { color: var(--teks); border: 1px solid rgba(227,173,82,.6); }
+  .aksi a.kedua:hover { background: rgba(227,173,82,.12); }
+  .aksi a:focus-visible, .kaki a:focus-visible { outline: 2px solid #fff4dc; outline-offset: 3px; }
+  .kaki .asal { margin-top: 18px; font-size: 13px; }
+  .kaki .asal a { color: var(--redup); }
+  .kaki .kecil { margin-top: 12px; font-size: 13px; color: var(--redup); }
+
+  @media (min-width: 640px) {
+    .isi { padding: 0 32px; }
+    .kepala { min-height: 520px; }
+    .kepala h1 { font-size: 64px; }
+    .kepala .sub { font-size: 22px; }
+    .menang { grid-template-columns: repeat(3, 1fr); }
+    .menang .kotak { display: block; }
+    .menang img { height: 130px; }
+    .alur { grid-template-columns: repeat(4, 1fr); }
+    .peran { grid-template-columns: 1fr 1fr; }
+    .kunci { grid-template-columns: 1fr 1fr; }
+    .rahasia { grid-template-columns: repeat(3, 1fr); }
+    .baru { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (min-width: 900px) {
+    .peran { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main class="lembar">
+
+  <header class="kepala">
+    <img src="https://crimson.alvinjauhar.com/img/kantor-startup/cover.jpg" alt="">
+    <div class="lapis"></div>
+    <div class="teks">
+      <img class="emblem" src="https://crimson.alvinjauhar.com/img/umum/emblem.jpg" alt="">
+      <h1>Crimson Trail</h1>
+      <div class="sub">Game tebak <em>siapa yang berbohong</em>, dimainkan dari HP.</div>
+      <div class="chip-baris">
+        <span class="chip">4–6 pemain</span>
+        <span class="chip">Buka link, ketik nama</span>
+        <span class="chip">Gratis, tanpa akun</span>
+        <span class="chip">Tidak perlu online bareng</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="aksi" aria-label="Mulai">
+    <a class="utama" href="https://crimson.alvinjauhar.com">Main sekarang</a>
+    <a class="kedua" href="buku-panduan-crimson-trail.pdf" download>Unduh buku panduan (PDF, 3,4 MB)</a>
+  </nav>
+
+  <div class="isi">
+
+    <section>
+      <h2 class="label">Intinya</h2>
+      <div class="inti">
+        <p>Sebuah kantor sedang diaudit. <strong>Satu pemain diam-diam jadi pengkhianat</strong> yang menyabotase kantor tiap fase.</p>
+        <p>Pemain lain adalah <strong>warga</strong>. Mereka mengumpulkan petunjuk, berdiskusi, lalu menuduh orang yang tepat.</p>
+        <p>Tidak ada yang gugur. Semua main sampai akhir. Satu game punya sampai 5 fase.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="label">Cara menang</h2>
+      <div class="menang">
+        <div class="kotak warga">
+          <img src="https://crimson.alvinjauhar.com/img/umum/akhir-warga.jpg" alt="">
+          <div class="t"><h3>Warga</h3>Tuduhan final tepat mengenai pengkhianat. Atau semua sabotase gagal.</div>
+        </div>
+        <div class="kotak khianat">
+          <img src="https://crimson.alvinjauhar.com/img/umum/akhir-pengkhianat.jpg" alt="">
+          <div class="t"><h3>Pengkhianat</h3>4 sabotase berhasil. Atau lolos dari tuduhan final.</div>
+        </div>
+        <div class="kotak netral">
+          <img src="https://crimson.alvinjauhar.com/img/umum/akhir-pemalsu.jpg" alt="">
+          <div class="t"><h3>Pemalsu</h3>Tidak pernah diskors, dan 3 petunjuk palsunya dipakai orang untuk vote.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="label">Satu fase, 4 langkah</h2>
+      <div class="alur">
+        <div class="langkah"><span class="no">1</span>
+          <img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt="">
+          <h3>Baca</h3><p>Cerita fase dan petunjuk baru.</p></div>
+        <div class="langkah"><span class="no">2</span>
+          <img src="https://crimson.alvinjauhar.com/img/umum/ikon-dm.jpg" alt="">
+          <h3>Diskusi</h3><p>Chat, DM rahasia, tanya 1 NPC.</p></div>
+        <div class="langkah"><span class="no">3</span>
+          <img src="https://crimson.alvinjauhar.com/img/umum/ikon-vote.jpg" alt="">
+          <h3>Kirim</h3><p>Pernyataan, kemampuan peran, dan vote.</p></div>
+        <div class="langkah"><span class="no">4</span>
+          <img src="https://crimson.alvinjauhar.com/img/umum/ikon-diskors.jpg" alt="">
+          <h3>Hasil</h3><p>Siapa diskors, sabotase berhasil atau gagal.</p></div>
+      </div>
+      <div class="ulang">Ulangi tiap fase. Mode Kilat: <strong>±2 jam per fase</strong>. Fase terakhir: <strong>tuduhan final</strong>, pilih siapa pengkhianatnya.</div>
+    </section>
+
+    <section>
+      <h2 class="label">Peran (rahasia, tekan lama kartumu)</h2>
+      <div class="peran">
+        <div class="p khianat"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-pengkhianat.jpg" alt=""><div><h3>Pembocor Data</h3><div class="fn">Pengkhianat</div><p>Sabotase 1 lokasi tiap fase. Sekali per game: kambing hitam.</p></div></div>
+        <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penyelidik.jpg" alt=""><div><h3>Auditor Internal</h3><div class="fn">Penyelidik</div><p>Periksa 1 lokasi atau 1 orang.</p></div></div>
+        <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penjaga.jpg" alt=""><div><h3>Kepala Keamanan</h3><div class="fn">Penjaga</div><p>Jaga 1 lokasi. Sabotase di sana gagal.</p></div></div>
+        <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penyadap.jpg" alt=""><div><h3>Admin Jaringan</h3><div class="fn">Penyadap</div><p>Sadap 1 orang: potongan DM dan lawan DM-nya, atau lokasinya.</p></div></div>
+        <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-saksi.jpg" alt=""><div><h3>Resepsionis</h3><div class="fn">Saksi</div><p>Tahu 2 nama. Satu pasti pengkhianat.</p></div></div>
+        <div class="p netral"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-pemalsu.jpg" alt=""><div><h3>Konsultan Eksternal</h3><div class="fn">Pemalsu</div><p>Tanam petunjuk palsu soal 1 orang.</p></div></div>
+      </div>
+      <div class="catatan">Satu pengkhianat di tiap game. Tidak semua peran muncul. Game pertama memakai mode perkenalan, tanpa Pemalsu.<br>Nama peran ikut tema. Kartumu menulis keduanya, mis. <strong>Resepsionis (Saksi)</strong>.</div>
+    </section>
+
+    <section>
+      <h2 class="label">Yang wajib diingat</h2>
+      <div class="kunci">
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-diskors.jpg" alt=""><p>Suara terbanyak <strong>diskors 1 fase</strong>, minimal 2 suara. Seri = tidak ada skors. Yang diskors tidak bisa vote dan DM, tapi boleh 3 pesan diskusi.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-sabotase.jpg" alt=""><p>Tiap sabotase <strong>meninggalkan petunjuk</strong> di fase berikutnya. Pengkhianat yang diskors tetap bisa menyabotase.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p>Petunjuk bisa samar, bahkan <strong>palsu</strong>. Uji silang dulu.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-darurat.jpg" alt=""><p><strong>Tuduhan darurat</strong> mulai fase 3, sekali per orang. Salah = sabotase gratis.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="label">Bantuan di aplikasi</h2>
+      <div class="baru">
+        <div class="b"><strong>Papan bukti</strong>Semua petunjuk per fase dan lokasi. Tandai yang kamu <em>curiga palsu</em>. Tanda hanya untukmu.</div>
+        <div class="b"><strong>Tag @nama</strong>Ketik @ dan nama pemain di diskusi. Namanya diberi warna.</div>
+        <div class="b"><strong>Layar akhir</strong>Tabel vote tiap fase dan linimasa semua aksi rahasia.</div>
+        <div class="b"><strong>Vote skip fase</strong>Semua sudah siap? Usulkan skip. Fase tutup kalau lebih dari separuh pemain setuju. Seri = batal.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="label">Aturan pertemanan</h2>
+      <div class="rahasia">
+        <div class="r"><strong>Jangan screenshot</strong>Kartu peran dan hasil rahasia hanya untukmu.</div>
+        <div class="r"><strong>Bohong boleh</strong>Di dalam game saja. Berhenti saat game selesai.</div>
+        <div class="r"><strong>DM bisa disadap</strong>Penyadap tahu dengan siapa kamu ber-DM. Pikirkan dulu sebelum menulis rahasia.</div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="kaki">
+    <div class="ajak">Ikuti benang merahnya. Jangan percaya siapa pun.</div>
+    <a class="tombol" href="https://crimson.alvinjauhar.com">Mulai main</a>
+    <div class="kecil">Tunggu link lobi dari host di grup WA.</div>
+    <div class="asal"><a href="/">alvinjauhar.com</a></div>
+  </footer>
+
+</main>
+</body>
+</html>
