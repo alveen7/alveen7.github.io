@@ -1,5 +1,5 @@
 ---
-judul: "Menanam pohon pensiun: yang terbaik 10 tahun lalu, yang kedua sekarang"
+judul: "Menanam pohon pensiun: Waktu yang terbaik 10 tahun lalu, waktu terbaik kedua ya sekarang"
 tanggal: 2026-12-09
 kategori: Investasi
 sampul: ./gambar/pensiun-pohon.svg
