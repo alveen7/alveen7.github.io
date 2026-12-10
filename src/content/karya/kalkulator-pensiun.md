@@ -9,11 +9,7 @@ gambar:
     alt: "Kalkulator Pensiun: lima angka hasil dan grafik saldo per usia, dengan data rekaan"
 ---
 
-## Masalahnya
-
-Saat membahas pensiun, saya sering berhenti di pertanyaan yang sama: dana yang dibutuhkan itu berapa, dan sekarang sudah sampai mana? Menghitung di kepala susah, karena ada inflasi dan hasil investasi yang jalan bertahun-tahun.
-
-## Solusinya
+Waktu pensiun saya tinggal sekitar 15 tahun lagi, dan pertanyaannya selalu sama: dana yang dibutuhkan berapa, dan sekarang sudah sampai mana? Menjawabnya di kepala hampir mustahil, karena inflasi dan hasil investasi berjalan bertahun-tahun. Cerita lengkapnya ada di tulisan [Menanam pohon pensiun: yang terbaik 10 tahun lalu, yang kedua sekarang](/tulisan/mulai-siapkan-pensiun-walau-telat/).
 
 Kalkulator di atas menghitung lima hal:
 
@@ -23,12 +19,6 @@ Kalkulator di atas menghitung lima hal:
 - sampai usia berapa dana bertahan,
 - setoran per bulan yang dibutuhkan untuk mencapai target.
 
-Semua hitungan jalan di browser kita. Tidak ada data yang dikirim ke mana pun. Tombol "Simpan asumsi" menyimpannya di browser ini saja.
-
-## Kenapa saya buat
-
-Saya membuatnya setelah sadar waktu pensiun tinggal sekitar 15 tahun lagi. Cerita lengkapnya ada di tulisan [Menanam pohon pensiun: yang terbaik 10 tahun lalu, yang kedua sekarang](/tulisan/mulai-siapkan-pensiun-walau-telat/).
-
-## Catatan
+Angka pengeluaran dan tabungan itu data pribadi, jadi semua hitungan jalan di browser kita. Tidak ada yang dikirim ke mana pun. Tombol "Simpan asumsi" menyimpannya di browser ini saja.
 
 Hasilnya simulasi dari asumsi yang kita isi, bukan saran investasi dan bukan janji hasil.

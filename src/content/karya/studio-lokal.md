@@ -12,14 +12,6 @@ gambar:
     alt: "Teleprompter layar penuh dengan tombol kecepatan"
 ---
 
-## Masalahnya
+Untuk membuat konten dari suara, saya butuh dikte, subtitle, rekam layar, dan teleprompter. Biasanya itu empat aplikasi berbeda. Yang bagus sering berbayar, dan sebagian mengirim rekaman kita ke internet untuk diproses.
 
-Untuk dikte, subtitle, rekam layar, dan teleprompter, biasanya kita butuh beberapa aplikasi. Banyak yang berbayar, dan sebagian mengirim rekaman kita ke internet.
-
-## Solusinya
-
-Saya satukan empat alat itu dalam satu halaman. Semuanya jalan di komputer sendiri.
-
-## Untuk siapa
-
-Orang yang membuat konten atau catatan dari suara.
+Studio Lokal menyatukan keempatnya dalam satu halaman di browser. Di belakangnya ada server kecil yang hanya bisa diakses dari komputer itu sendiri. Pengenalan suaranya memakai model Whisper yang tersimpan di komputer, jadi rekaman suara dan layar tidak pernah keluar.

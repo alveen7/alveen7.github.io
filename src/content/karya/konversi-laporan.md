@@ -12,16 +12,8 @@ gambar:
     alt: "Daftar file teks hasil konversi, dengan file indeks di paling atas"
 ---
 
-## Masalahnya
+Saya membaca laporan keuangan emiten dengan bantuan AI. Satu laporan tahunan bisa ratusan halaman, dan kalau diberikan apa adanya, kuota habis untuk tata letak dan halaman yang tidak saya perlukan. Memotongnya manual juga bukan jawaban: lama, dan bagian penting bisa ikut terbuang.
 
-Laporan tahunan emiten bisa ratusan halaman, dan dokumen lain juga sering panjang. Kalau semua diberikan ke AI apa adanya, kuota cepat habis.
+Alat ini mengubah dokumen menjadi file .md, teks polos yang hemat token (token adalah satuan teks yang dihitung AI). Isinya tetap utuh, tapi jauh lebih ringan. PDF dipecah per 10 halaman, jadi AI cukup membuka bagian yang sedang dicari.
 
-## Solusinya
-
-Alat ini mengubah dokumen menjadi file .md, yaitu teks polos yang ramah token (token adalah satuan teks yang dihitung AI). Yang bisa diolah bukan hanya laporan emiten, tapi juga PDF lain, Word, Excel, dan CSV.
-
-PDF dipecah per 10 halaman, jadi AI cukup membuka bagian yang kita cari. PDF hasil scan belum bisa dibaca.
-
-## Untuk siapa
-
-Siapa saja yang memakai AI untuk menganalisa dokumen, termasuk investor yang membaca laporan keuangan.
+Selain laporan emiten, alat ini juga bisa mengolah PDF lain, Word, Excel, dan CSV. PDF hasil scan belum bisa dibaca.
