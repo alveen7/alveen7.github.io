@@ -5,6 +5,7 @@ const p = 'fill="#fff" stroke="#1d1d1f" stroke-width="3.5" stroke-linejoin="roun
 const a = 'fill="#ff6a3d" stroke="#1d1d1f" stroke-width="3.5" stroke-linejoin="round"';
 
 export const ikon = {
+  dokumen: `<path d="M12 6h28l12 12v40H12z" ${p}/><path d="M40 6v12h12" ${g}/><circle cx="24" cy="26" r="5" ${a}/><path d="M33 24h11M20 38h24M20 46h18" ${g}/>`,
   pohon: `<path d="M29 58V40h6v18" ${p}/><path d="M18 40a11 11 0 0 1-3-21 14 14 0 0 1 27-5 11 11 0 0 1 6 21 9 9 0 0 1-9 5z" ${p}/><path d="M6 58h52" ${g}/><circle cx="50" cy="50" r="5" ${a}/>`,
   headphone: `<path d="M12 38v-6a20 20 0 0 1 40 0v6" ${g}/><rect x="8" y="36" width="12" height="18" rx="5" ${a}/><rect x="44" y="36" width="12" height="18" rx="5" ${a}/>`,
   tanya: `<path d="M8 12h40a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H26l-12 10V44H8a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z" ${p}/><path d="M23 23a5 5 0 1 1 7 5c-2 1-2 2-2 4" ${g}/><circle cx="28" cy="38" r="2" fill="#1d1d1f"/><circle cx="54" cy="12" r="7" ${a}/>`,
