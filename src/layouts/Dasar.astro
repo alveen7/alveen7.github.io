@@ -1,9 +1,23 @@
 ---
 import '../gaya.css';
 import { bagian, ikuti } from '../bagian.js';
+import { NAMA, orang, situsWeb } from '../seo.js';
 // gambar: gambar preview link (og:image). Default gambar umum situs; tiap tulisan punya /og/<slug>.png.
-const { judul, deskripsi = 'Langkah pakai AI yang bisa langsung dicoba di kantor.', gambar = '/og/situs.png' } = Astro.props;
+// jenis: 'article' untuk halaman tulisan. skema: data terstruktur tambahan (JSON-LD) untuk halaman ini.
+const {
+  judul,
+  deskripsi = 'Langkah pakai AI yang bisa langsung dicoba di kantor.',
+  gambar = '/og/situs.png',
+  jenis = 'website',
+  skema = [],
+} = Astro.props;
 const alamat = new URL(Astro.url.pathname, Astro.site);
+// Nama pemilik di judul tab supaya pencarian nama ketemu. Judul tulisan sudah panjang, jadi tidak diberi akhiran.
+const judulTab = jenis === 'article' || judul.includes(NAMA) ? judul : `${judul} · ${NAMA}`;
+const jsonld = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [situsWeb(Astro.site), orang(Astro.site), ...skema],
+}).replace(/</g, '\\u003c');
 const jalur = Astro.url.pathname;
 const aktif = (slug) => (slug ? jalur.startsWith(`/${slug}/`) : jalur === '/');
 ---
@@ -12,9 +26,10 @@ const aktif = (slug) => (slug ? jalur.startsWith(`/${slug}/`) : jalur === '/');
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>{judul}</title>
+    <title>{judulTab}</title>
     <meta name="description" content={deskripsi} />
-    <meta property="og:type" content="website" />
+    <link rel="canonical" href={alamat} />
+    <meta property="og:type" content={jenis} />
     <meta property="og:site_name" content="alvinjauhar.com" />
     <meta property="og:title" content={judul} />
     <meta property="og:description" content={deskripsi} />
@@ -23,6 +38,7 @@ const aktif = (slug) => (slug ? jalur.startsWith(`/${slug}/`) : jalur === '/');
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={jsonld} />
   </head>
   <body>
     <a class="lompat" href="#isi">Langsung ke isi</a>

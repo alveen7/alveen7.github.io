@@ -26,7 +26,7 @@ const kelompok = Object.entries(jenisKarya)
   .filter((k) => k.isi.length > 0);
 ---
 {karya ? (
-  <Dasar judul={karya.data.judul}>
+  <Dasar judul={karya.data.judul} deskripsi={karya.data.ringkas}>
     <article>
       <div class="kepala">
         <p class="label"><a href="/karya/">Karya</a><span>{jenisKarya[karya.data.jenis]}</span></p>
@@ -43,7 +43,7 @@ const kelompok = Object.entries(jenisKarya)
     </article>
   </Dasar>
 ) : (
-  <Dasar judul="Karya">
+  <Dasar judul="Karya" deskripsi="Alat-alat ini berawal dari hal yang mengganjal saat saya bekerja. Saya bayangkan dulu solusi yang saya mau, lalu saya bangun bersama AI.">
     <div class="kepala">
       <h1>Karya</h1>
       <p class="pengantar">Alat-alat ini berawal dari hal yang mengganjal saat saya bekerja. Saya bayangkan dulu solusi yang saya mau, lalu saya bangun bersama AI.</p>

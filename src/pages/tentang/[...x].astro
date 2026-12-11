@@ -5,12 +5,16 @@ import Dasar from '../../layouts/Dasar.astro';
 import foto from '../../assets/foto-alvin.jpg';
 import { tampil } from '../../bagian.js';
 import { Content, frontmatter } from '../../halaman/tentang.md';
+import teks from '../../halaman/tentang.md?raw';
+import { pembuka } from '../../seo.js';
+
+const skema = [{ '@type': 'ProfilePage', url: new URL('/tentang/', Astro.site).href, mainEntity: { '@id': new URL('/#orang', Astro.site).href } }];
 
 export function getStaticPaths() {
   return tampil('tentang') ? [{ params: { x: undefined } }] : [];
 }
 ---
-<Dasar judul={frontmatter.judulTab}>
+<Dasar judul={frontmatter.judulTab} deskripsi={pembuka(teks)} skema={skema}>
   <div class="kepala">
     <Image class="foto-tentang" src={foto} alt="Alvin Jauhar" width={160} height={160} densities={[1, 2]} />
     <h1>{frontmatter.judul}</h1>

@@ -3,7 +3,7 @@
 // Tanpa `aktif`, daftar berisi semua tulisan.
 import Dasar from '../layouts/Dasar.astro';
 import Ubin from './Ubin.astro';
-import { kategori, slugKategori } from '../kategori.js';
+import { kategori, slugKategori, deskripsiKategori } from '../kategori.js';
 
 const { daftar, aktif } = Astro.props;
 const pilihan = [
@@ -12,7 +12,10 @@ const pilihan = [
 ];
 const dipilih = aktif ?? 'Semua';
 ---
-<Dasar judul={aktif ?? 'Tulisan'}>
+<Dasar
+  judul={aktif ? `Tulisan ${aktif}` : 'Tulisan'}
+  deskripsi={aktif ? deskripsiKategori[aktif] : 'Tulisan tentang AI praktis untuk kerja kantor, komunikasi dan presentasi, dan investasi.'}
+>
   <div class="kepala">
     <h1>Tulisan</h1>
     <nav class="saring" aria-label="Kategori tulisan">

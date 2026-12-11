@@ -9,6 +9,7 @@ import Ubin from '../../components/Ubin.astro';
 import DaftarTulisan from '../../components/DaftarTulisan.astro';
 import Bagikan from '../../components/Bagikan.astro';
 import { tampil, ikuti } from '../../bagian.js';
+import { pembuka } from '../../seo.js';
 
 export async function getStaticPaths() {
   if (!tampil('tulisan')) return [];
@@ -26,13 +27,27 @@ const { Content, headings = [] } = tulisan ? await render(tulisan) : {};
 const daftarIsi = headings.filter((h) => h.depth === 2);
 const lain = daftar.filter((entri) => entri.id !== tulisan?.id).slice(0, 3);
 // Paragraf pembuka jadi deskripsi preview link.
-const pembuka = tulisan?.body?.split(/\r?\n\s*\r?\n/).map((p) => p.trim()).find((p) => p && !p.startsWith('!') && !p.startsWith('#'))?.replace(/[*_`]/g, '');
-const deskripsi = pembuka && pembuka.length > 160 ? pembuka.slice(0, 157) + '...' : pembuka;
+const deskripsi = pembuka(tulisan?.body);
+const alamat = tulisan && new URL(`/tulisan/${tulisan.id}/`, Astro.site).href;
+const skema = tulisan
+  ? [{
+      '@type': 'BlogPosting',
+      headline: tulisan.data.judul,
+      description: deskripsi,
+      datePublished: tulisan.data.tanggal.toISOString().slice(0, 10),
+      inLanguage: 'id-ID',
+      url: alamat,
+      mainEntityOfPage: alamat,
+      image: new URL(`/og/${tulisan.id}.png`, Astro.site).href,
+      articleSection: tulisan.data.kategori,
+      author: { '@id': new URL('/#orang', Astro.site).href },
+    }]
+  : [];
 const formatTanggal = (tanggal) =>
   tanggal.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 {tulisan ? (
-  <Dasar judul={tulisan.data.judul} deskripsi={deskripsi} gambar={`/og/${tulisan.id}.png`}>
+  <Dasar judul={tulisan.data.judul} deskripsi={deskripsi} gambar={`/og/${tulisan.id}.png`} jenis="article" skema={skema}>
     <article>
       <div class="kepala">
         <p class="label"><a href="/tulisan/">Tulisan</a><span>{tulisan.data.kategori}</span></p>
@@ -45,7 +60,7 @@ const formatTanggal = (tanggal) =>
       <div class="dua">
         <div class="isi"><Content /></div>
         <aside>
-          <Bagikan judul={tulisan.data.judul} alamat={new URL(`/tulisan/${tulisan.id}/`, Astro.site).href} />
+          <Bagikan judul={tulisan.data.judul} alamat={alamat} />
           {daftarIsi.length > 0 && (
             <nav class="kotak" aria-label="Daftar isi">
               <h2>Di tulisan ini</h2>
