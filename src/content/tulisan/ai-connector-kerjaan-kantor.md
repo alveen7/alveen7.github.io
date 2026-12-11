@@ -7,9 +7,9 @@ sampulTeks: "Stop jadi kurir *copy‑paste*"
 sampulIkon: alur
 ---
 
-Coba hitung berapa kali dalam sehari kita copy teks dari satu aplikasi lalu paste ke aplikasi lain. Brief ada di Notion, desainnya di Canva, dan kita yang jadi kurir di tengah.
+Saya sudah pake AI connector (sambungan antara AI dan aplikasi lain) untuk kerjaan sendiri. Lewat Notion, AI bikin catatan dan ngurus kanban board saya. Lewat clasp (alat untuk mengelola kode Google Apps Script), AI langsung mengedit kode Apps Script, jadi saya ga perlu jadi kurir copy paste di tengah.
 
-Banyak yang mengira AI connector (sambungan antara AI dan aplikasi lain) cuma buat nyambungin Google Calendar atau nyari jadwal rapat. Menurut saya potensi besarnya ada di kerjaan yang loncat-loncat antar aplikasi.
+Banyak yang mengira AI connector cuma buat nyambungin Google Calendar atau nyari jadwal rapat. Menurut saya potensi besarnya ada di kerjaan yang loncat-loncat antar aplikasi.
 
 **Singkatnya:** kalau AI bisa baca sumber kerja kita langsung, kita tinggal fokus memeriksa hasilnya.
 

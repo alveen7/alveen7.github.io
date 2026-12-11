@@ -7,7 +7,7 @@ sampulTeks: "Guru les pribadi, *24 jam*"
 sampulIkon: topi
 ---
 
-Dulu belajar berarti baca buku lalu praktek. Sekarang kita bisa minta AI buatkan kurikulum, roadmap, kuis, sampai evaluasinya.
+Saya belajar analisa investasi dan coding pake AI sebagai tutor. Baca buku buat saya agak lama dan ngebosenin, makanya sekalian saya explore AI-nya. Ternyata AI bisa diminta bikin kurikulum, roadmap, kuis, sampai evaluasinya.
 
 Kalau AI cuma dipake buat ngerjain tugas, tugasnya memang beres, tapi kemampuan kita ya segitu aja.
 

@@ -88,7 +88,7 @@ Lalu saya lihat apa bedanya kalau saya mulai investasi lebih awal. Skenarionya s
 
 Mulai 10 tahun lebih awal, setoran yang dibutuhkan lebih dari dua kali lebih ringan. Sebabnya compounding: hasil investasi ikut menghasilkan lagi, dan waktu yang bekerja paling banyak.
 
-Karenanya Warren Buffett, yang baru wafat 1 Desember kemarin, sering menyebut compounding sebagai kunci kekayaannya.
+Karenanya Warren Buffett, yang wafat 1 Desember 2026 di usia 96 tahun, sering menyebut compounding sebagai kunci kekayaannya.
 
 Grafik berikut menunjukkan hal yang sama dari sisi lain, dengan setoran Rp5 juta per bulan. Yang mulai 10 tahun lalu punya sekitar Rp3,6 miliar saat pensiun. Yang mulai sekarang sekitar Rp1,6 miliar.
 
@@ -142,5 +142,6 @@ Kalau hasilnya terasa berat, tarik napas dulu. Saya juga begitu. Setelah itu kit
 - Kemenkeu (DJPPR), [materi pemasaran SR025](https://media.kemenkeu.go.id/getmedia/1b127fad-f85c-4aa1-be4a-8976f9a7b2b9/SR025-Slide-Marketing.pdf), penawaran 21 Agustus sampai 16 September 2026: kupon 6,80% (3 tahun) dan 6,90% (5 tahun), PPh final 10%. Contoh ini bukan rekomendasi membeli produk tertentu.
 - William P. Bengen, "Determining Withdrawal Rates Using Historical Data", Journal of Financial Planning, Oktober 1994.
 - Cooley, Hubbard, dan Walz, "Retirement Savings: Choosing a Withdrawal Rate That Is Sustainable", AAII Journal, Februari 1998 (dikenal sebagai Trinity Study).
+- Wikipedia, [Warren Buffett](https://id.wikipedia.org/wiki/Warren_Buffett): wafat Selasa, 1 Desember 2026 waktu Amerika Serikat (Rabu, 2 Desember 2026 WIB), di usia 96 tahun.
 - Semua angka contoh dibuat 9 Desember 2026 dengan Kalkulator Pensiun dan rekaan, bukan kondisi penulis. Asumsi: usia 40, pensiun 55, modal awal nol (kecuali dinyatakan lain), setoran Rp5 juta per bulan tetap (kecuali dinyatakan lain), pengeluaran Rp10 juta per bulan, return 6%, return setelah pensiun 5%, inflasi 4%, penarikan 4%.
 - Tulisan ini berbagi pengalaman dan cara menghitung. Ini bukan saran investasi, dan bukan ajakan membeli atau menjual produk apa pun.
