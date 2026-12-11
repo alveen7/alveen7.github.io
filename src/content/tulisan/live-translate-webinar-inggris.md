@@ -7,7 +7,7 @@ sampulTeks: "Webinar Inggris, *langsung paham*"
 sampulIkon: headphone
 ---
 
-Buat yang sering ikut webinar atau call vendor berbahasa Inggris, ada kabar yang lumayan berguna. Live translate di aplikasi Google Translate sekarang jalan pake model baru, namanya Gemini 4 Live Translate.
+Baru tau Live translate di aplikasi Google Translate sekarang jalan pake model baru, namanya Gemini 4 Live Translate. Ini lumayan berguna buat yang sering ikut webinar atau call vendor berbahasa Inggris.
 
 Yang paling berat itu webinar yang pembicaranya ngomong cepat, karena kalimat pertama belum selesai dicerna, slide-nya sudah pindah dua kali.
 

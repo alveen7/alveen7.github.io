@@ -9,7 +9,7 @@ gambar:
     alt: "Kalkulator Pensiun: lima angka hasil dan grafik saldo per usia, dengan data rekaan"
 ---
 
-Waktu pensiun saya tinggal sekitar 15 tahun lagi, dan pertanyaannya selalu sama: dana yang dibutuhkan berapa, dan sekarang sudah sampai mana? Menjawabnya di kepala hampir mustahil, karena inflasi dan hasil investasi berjalan bertahun-tahun. Cerita lengkapnya ada di tulisan [Menanam pohon pensiun: yang terbaik 10 tahun lalu, yang kedua sekarang](/tulisan/mulai-siapkan-pensiun-walau-telat/).
+Waktu pensiun saya tinggal sekitar 15 tahun lagi, dan pertanyaannya selalu sama: dana yang dibutuhkan berapa, dan sekarang sudah sampai mana? Menjawabnya di kepala hampir mustahil, karena inflasi dan hasil investasi berjalan bertahun-tahun. Cerita lengkapnya ada di tulisan [Menanam pohon pensiun: Waktu yang terbaik 10 tahun lalu, waktu terbaik kedua ya sekarang](/tulisan/mulai-siapkan-pensiun-walau-telat/).
 
 Kalkulator di atas menghitung lima hal:
 

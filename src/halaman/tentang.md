@@ -15,12 +15,12 @@ AI saya pakai untuk riset, menyusun slide, sampai membuat aplikasi kecil dengan 
 
 - Alumni Universitas Brawijaya.
 - Pemenang kompetisi GKM tingkat perusahaan dua tahun berturut-turut, dan Platinum di TKMPN (konvensi mutu nasional) untuk program digitalisasi mutu.
-- Menjadi fasilitator beberapa team yang kompetisi di TKMPN ke 29 dan 30 di Batam dan Padang yang praise to GOD mereka meraih Diamond.
+- Fasilitator beberapa tim di TKMPN ke-29 (Batam) dan ke-30 (Padang), dan (thank God) semuanya meraih Diamond.
 - Menyukai dunia edukasi, sempat menjadi Praktisi Mengajar di Universitas Wisnuwardhana (2023) dan Universitas Brawijaya (2024).
 - Internal auditor FSSC 22000, ISO 22000, ISO 9001, dan Halal.
 
 ## Tentang website ini
 
-Di sini saya bagikan apa yang sudah saya lakukan dengan AI, dunia investasi, lengkap dengan prompt, langkah, dan contohnya.
+Di sini saya bagikan yang sudah saya coba soal AI dan investasi, lengkap dengan prompt, langkah, dan contohnya.
 
 Tulisan di sini pendapat pribadi saya, bukan sikap tempat saya bekerja.

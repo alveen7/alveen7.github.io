@@ -7,7 +7,7 @@ sampulTeks: "Telat 10 tahun? *Masih bisa*"
 sampulIkon: pohon
 ---
 
-Di usia akhir 30an, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasi edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?
+Di usia akhir 30an, saya dapat training dari perusahaan soal persiapan pensiun. I'm grateful kalau perusahaan saya cukup baik ngasih edukasi ke karyawannya. Dari sana diajarin ngitung angka asset berapa sih supaya setelah pensiun ga kerja lagi?
 
 Saya masukkan angka-angka saya ke Kalkulator Pensiun, dan hasilnya bikin saya diam: waktu kerja tinggal sekitar 15 tahun, dan dananya jauh dari cukup.
 
@@ -21,7 +21,7 @@ Tulisan ini cerita apa yang saya rasakan setelah itu, dan apa yang saya lakukan.
 
 Sebelum training itu, pensiun terasa masih lama. Rasanya ga perlu buru-buru dihitung.
 
-Training itu mengubah cara saya melihatnya. Pensiun bukan lagi perasaan "nanti saja". Ia jadi angka yang bisa dihitung hari ini.
+Training itu mengubah cara saya melihatnya. Sejak itu, pensiun jadi angka yang bisa saya hitung hari ini.
 
 ## Suatu hari, angkanya muncul
 

@@ -12,7 +12,7 @@ gambar:
 
 Di game social deduction, satu pemain diam-diam jadi pengkhianat. Pemain lain mencarinya lewat petunjuk dan diskusi. Saya ingin memainkannya bersama teman, tapi kami tidak tinggal di satu tempat dan jadwalnya padat. Game sejenis biasanya menuntut semua orang online di jam yang sama, kadang juga harus install aplikasi dan buat akun.
 
-Jadi saya buat Crimson Trail. Game ini jalan di browser HP, tanpa install, tanpa akun, dan gratis. Host membuat lobby, lalu membagikan link di grup WhatsApp. Ada dua mode. Mode Santai berjalan satu fase per hari dengan tenggat jam 21.00. Mode Kilat selesai dalam sehari.
+Jadi saya buat Crimson Trail. Game ini jalan di browser HP dan gratis. Ga perlu install atau bikin akun. Host membuat lobby, lalu membagikan link di grup WhatsApp. Ada dua mode. Mode Santai berjalan satu fase per hari dengan tenggat jam 21.00. Mode Kilat selesai dalam sehari.
 
 Masalahnya, game seperti ini biasanya butuh moderator yang tahu semua rahasia, padahal saya juga mau ikut main. Akhirnya semua aturan berjalan otomatis di server. Server menyimpan peran dan aksi rahasia, dan HP tiap pemain hanya menerima datanya sendiri. Karakter cerita (NPC) memberi petunjuk dan bisa diinterogasi, jadi diskusi tetap hidup walau pemainnya sedikit.
 
