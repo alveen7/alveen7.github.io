@@ -3,11 +3,11 @@ judul: "AI connector bisa lebih dari sekadar cek jadwal rapat"
 tanggal: 2026-10-26
 kategori: AI praktis
 sampul: ./gambar/connector-banding.svg
-sampulTeks: "Stop jadi kurir *copy‑paste*"
+sampulTeks: "Ga perlu *copy paste* lagi"
 sampulIkon: alur
 ---
 
-Saya sudah pake AI connector (sambungan antara AI dan aplikasi lain) untuk kerjaan sendiri. Lewat Notion, AI bikin catatan dan ngurus kanban board saya. Lewat clasp (alat untuk mengelola kode Google Apps Script), AI langsung mengedit kode Apps Script, jadi saya ga perlu jadi kurir copy paste di tengah.
+Saya sudah pake AI connector (sambungan antara AI dan aplikasi lain) untuk kerjaan sendiri. Lewat Notion, AI bikin catatan dan ngurus kanban board saya. Lewat clasp (alat untuk mengelola kode Google Apps Script), AI langsung mengedit kode Apps Script, jadi saya ga perlu copy paste bolak-balik.
 
 Banyak yang mengira AI connector cuma buat nyambungin Google Calendar atau nyari jadwal rapat. Menurut saya potensi besarnya ada di kerjaan yang loncat-loncat antar aplikasi.
 
