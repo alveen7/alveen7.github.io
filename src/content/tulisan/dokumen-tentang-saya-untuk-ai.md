@@ -19,7 +19,7 @@ Padahal AI-nya bisa diminta nyusun sendiri catatan tentang kita.
 
 Di chat baru, AI ga tahu kita kerja apa, lagi pegang project apa, atau mau dijawab kayak gimana. Bagian yang kosong diisi tebakan. Tebakannya biasanya jawaban yang "aman" buat semua orang, makanya terasa umum.
 
-Kita bisa jelasin di awal tiap chat. Masalahnya, ga ada yang sempat ngetik itu tiap hari.
+Kita bisa jelasin di awal tiap chat. Cuma, ga ada yang sempat ngetik itu tiap hari.
 
 ## Tiga langkah bikin dokumennya
 

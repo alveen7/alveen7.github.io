@@ -7,7 +7,7 @@ sampulTeks: "Angka ini ternyata *teks*"
 sampulIkon: sel
 ---
 
-Bayangkan laporan bulanan sudah mau dikirim, lalu totalnya ga cocok dengan hitungan kita. Ditelusuri satu per satu, ternyata ada angka yang tersimpan sebagai teks.
+Laporan bulanan sudah mau dikirim, lalu totalnya ga cocok dengan hitungan kita. Ditelusuri satu per satu, ternyata ada angka yang tersimpan sebagai teks.
 
 Yang bikin lama saat merapikan laporan Excel seringnya data mentahnya: format nyasar, order dobel, atau filter yang salah.
 

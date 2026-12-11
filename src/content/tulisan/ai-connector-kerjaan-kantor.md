@@ -17,7 +17,7 @@ Banyak yang mengira AI connector cuma buat nyambungin Google Calendar atau nyari
 
 ## Masalahnya ada di pindah-memindah
 
-Bayangkan tim marketing mau bikin presentasi kampanye baru (ini skenario rekaan).
+Contohnya, tim marketing mau bikin presentasi kampanye baru (ini skenario rekaan).
 
 Brief tercatat acak di satu halaman Notion. Tujuan kampanye ada di paragraf atas, target audiens nyempil di tengah, jadwalnya di tabel paling bawah. Desainer harus bolak-balik baca sebelum buka Canva, lalu bikin slide dari nol.
 
