@@ -83,6 +83,7 @@ a { color: inherit; }
 .penutup { width: calc(100% - 40px); max-width: 1080px; margin: clamp(64px, 9vw, 112px) auto clamp(48px, 7vw, 88px); padding: clamp(36px, 6vw, 72px) 20px; border-radius: 32px; background: var(--gelap); color: #fff; text-align: center; }
 .penutup h2 { margin-bottom: 24px; font-size: clamp(28px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.025em; }
 footer { padding: 28px 20px; border-top: 1px solid var(--garis); text-align: center; font-size: 13px; color: var(--redup); }
+footer .toko { margin-top: 6px; }
 
 /* Kepala halaman dalam: daftar, halaman baca, dan halaman sementara */
 .kepala { max-width: 900px; margin-inline: auto; padding: clamp(48px, 8vw, 96px) 20px 0; text-align: center; }
