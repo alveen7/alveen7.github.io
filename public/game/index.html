@@ -119,6 +119,9 @@
   .baru { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .b { background: rgba(227,173,82,.08); border: 1px solid rgba(227,173,82,.4); border-radius: 12px; padding: 12px 14px; font-size: 15px; line-height: 1.4; }
   .b strong { display: block; color: var(--amber); font-size: 16px; margin-bottom: 2px; }
+  .b ul { margin: 4px 0 0; padding-left: 18px; }
+  .b li { margin: 3px 0; }
+  .b .tgl { font-weight: 400; color: var(--redup); font-size: 13px; }
   .catatan { margin-top: 10px; font-size: 14px; color: var(--redup); text-align: center; }
 
   .kunci { display: grid; grid-template-columns: 1fr; gap: 10px; }
@@ -135,6 +138,7 @@
   .kaki a.tombol { display: inline-block; font-size: 18px; font-weight: 700; color: var(--bg); background: var(--amber); text-decoration: none; border-radius: 40px; padding: 12px 28px; }
   .kaki a.tombol:hover { background: #f0c070; }
   .kaki a.tombol:focus-visible { outline: 2px solid #fff4dc; outline-offset: 3px; }
+  .kaki .kecil { margin-top: 12px; font-size: 13px; color: var(--redup); }
   .aksi { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 8px 16px 28px; }
   .aksi a { display: inline-block; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 40px; padding: 11px 22px; }
   .aksi a.utama { color: var(--bg); background: var(--amber); }
@@ -144,7 +148,6 @@
   .aksi a:focus-visible, .kaki a:focus-visible { outline: 2px solid #fff4dc; outline-offset: 3px; }
   .kaki .asal { margin-top: 18px; font-size: 13px; }
   .kaki .asal a { color: var(--redup); }
-  .kaki .kecil { margin-top: 12px; font-size: 13px; color: var(--redup); }
 
   @media (min-width: 640px) {
     .isi { padding: 0 32px; }
@@ -203,6 +206,7 @@
     <a href="#wajib">Wajib diingat</a>
     <a href="#tema">Tema</a>
     <a href="#fitur">Fitur</a>
+    <a href="#baru-versi">Yang baru</a>
   </nav>
 
   <div class="isi">
@@ -250,12 +254,12 @@
           <h3>Diskusi</h3><p>Chat, DM rahasia, tanya 1 NPC.</p></div>
         <div class="langkah"><span class="no">3</span>
           <img src="https://crimson.alvinjauhar.com/img/umum/ikon-vote.jpg" alt="">
-          <h3>Kunci</h3><p>Kunci kemampuan peran dan kunci suara (pernyataan dan vote). Kunci itu final.</p></div>
+          <h3>Siap</h3><p>Pilih kemampuan, pernyataan, dan vote, lalu tandai siap. Boleh diubah atau batal siap sampai fase tutup.</p></div>
         <div class="langkah"><span class="no">4</span>
           <img src="https://crimson.alvinjauhar.com/img/umum/ikon-diskors.jpg" alt="">
           <h3>Hasil</h3><p>Siapa diskors, sabotase berhasil atau gagal.</p></div>
       </div>
-      <div class="ulang">Ulangi tiap fase. Mode Kilat: <strong>±2 jam per fase</strong>. Fase terakhir: <strong>tuduhan final</strong>, pilih siapa pengkhianatnya.</div>
+      <div class="ulang">Fase tutup lebih cepat kalau semua pemain siap. Ulangi tiap fase. Mode Kilat: <strong>±2 jam per fase</strong>. Fase terakhir: <strong>tuduhan final</strong>, pilih siapa pengkhianatnya.</div>
     </section>
 
     <section id="wajib">
@@ -265,7 +269,8 @@
         <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-sabotase.jpg" alt=""><p>Tiap sabotase <strong>meninggalkan petunjuk</strong> di fase berikutnya, berawalan "Fase lalu:". Pengkhianat yang diskors tetap bisa menyabotase.</p></div>
         <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p>Petunjuk bisa samar, bahkan <strong>palsu</strong>. Uji silang dulu.</p></div>
         <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-darurat.jpg" alt=""><div class="isi-k"><p><strong>Tuduhan darurat</strong>: mulai fase 3, <strong>sekali per game</strong>. Benar = warga menang. Salah = sabotase gratis.</p><details><summary>Selengkapnya</summary><p>Satu pemain mengusulkan, satu pemain lain mendukung di fase yang sama. Pengkhianat boleh ikut. Pemalsu tidak. Tanpa dukungan = batal, jatah tetap ada. Nama pengusul dan pendukung rahasia sampai layar akhir. Mengusulkan berarti siap menanggung akibatnya.</p></details></div></div>
-        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p><strong>3 ruangan terbuka</strong> tiap fase, diumumkan di awal fase. Sabotase, jaga, dan periksa hanya ke ruangan terbuka. Jejak sabotase sedikit lebih samar.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p><strong>3 ruangan terbuka</strong> tiap fase, diumumkan di awal fase. Sabotase, jaga, dan periksa hanya ke ruangan terbuka. Petunjuk hanya menyebut ruangan yang terbuka di fase itu. Jejak sabotase sedikit lebih samar.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-dm.jpg" alt=""><p><strong>Sisa pesan</strong> tampil di bawah kotak tulis Diskusi. Batasnya 30 pesan per fase, obrolan dan DM dihitung bersama.</p></div>
       </div>
     </section>
 
@@ -284,7 +289,7 @@
           <p>Host memilihnya di lobi, atau lewat Acak.</p>
         </div>
         <div class="peran" style="margin-top:12px">
-        <div class="p khianat"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-pengkhianat.jpg" alt=""><div><h3>Pembocor Data</h3><div class="fn">Pengkhianat</div><p>Sabotase 1 ruangan terbuka tiap fase. Sekali per game: kambing hitam.</p></div></div>
+        <div class="p khianat"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-pengkhianat.jpg" alt=""><div><h3>Pembocor Data</h3><div class="fn">Pengkhianat</div><p>Sabotase 1 ruangan terbuka tiap fase. Sekali per game: kambing hitam. Sekali per game: Cabut Akses. Korban langsung tidak bisa vote dan tidak bisa memakai kemampuan di fase itu.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penyelidik.jpg" alt=""><div><h3>Auditor Internal</h3><div class="fn">Penyelidik</div><p>Periksa 1 ruangan terbuka atau 1 orang. Hasil tentang orang bisa keliru.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penjaga.jpg" alt=""><div><h3>Kepala Keamanan</h3><div class="fn">Penjaga</div><p>Jaga 1 ruangan terbuka. Sabotase di sana gagal.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kantor-startup/peran-penyadap.jpg" alt=""><div><h3>Admin Jaringan</h3><div class="fn">Penyadap</div><p>Sadap 1 orang: selalu tahu lokasinya, plus sampai 2 pesan DM utuh dan lawan DM-nya.</p></div></div>
@@ -301,7 +306,7 @@
           <p>Host memilih tema ini di lobi. Pilihan "Acak" belum memuatnya. Alur dan cara menang sama seperti di atas. Yang baru: Sumpah dan nama peran.</p>
         </div>
         <div class="peran" style="margin-top:12px">
-        <div class="p khianat"><img src="https://crimson.alvinjauhar.com/img/kastil-ardhen/peran-pengkhianat.jpg" alt=""><div><h3>Vargen Agent</h3><div class="fn">Pengkhianat</div><p>Sabotase 1 ruangan terbuka tiap fase. Itu juga ruangan sumpah jujurmu, walau sabotasenya acak. Sekali per game: kambing hitam.</p></div></div>
+        <div class="p khianat"><img src="https://crimson.alvinjauhar.com/img/kastil-ardhen/peran-pengkhianat.jpg" alt=""><div><h3>Vargen Agent</h3><div class="fn">Pengkhianat</div><p>Sabotase 1 ruangan terbuka tiap fase. Itu juga ruangan sumpah jujurmu, walau sabotasenya acak. Sekali per game: kambing hitam. Sekali per game: Racun. Korban langsung tidak bisa vote dan tidak bisa memakai kemampuan di fase itu.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kastil-ardhen/peran-penyelidik.jpg" alt=""><div><h3>Inquisitor</h3><div class="fn">Penyelidik</div><p>Periksa 1 ruangan terbuka atau 1 orang. Hasil tentang orang bisa keliru.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kastil-ardhen/peran-penjaga.jpg" alt=""><div><h3>Guard Captain</h3><div class="fn">Penjaga</div><p>Jaga 1 ruangan terbuka. Sabotase di sana gagal.</p></div></div>
         <div class="p"><img src="https://crimson.alvinjauhar.com/img/kastil-ardhen/peran-penyadap.jpg" alt=""><div><h3>Spymaster</h3><div class="fn">Penyadap</div><p>Awasi 1 orang: tahu ruangan yang ia datangi, plus sampai 2 pesan DM-nya dan lawan DM-nya.</p></div></div>
@@ -311,8 +316,8 @@
       <div class="catatan">Vargen Agent, Inquisitor, dan Guard Captain selalu ada. Di 4 sampai 5 pemain, peran lain diacak. Di 6 pemain, semua peran dipakai. Mode perkenalan tanpa Wandering Bard.</div>
         <h3 class="sub-judul">Aturan tambahan: Sumpah</h3>
         <div class="kunci">
-        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-lilin-menyala.jpg" alt=""><p><strong>Bersumpah tiap fase.</strong> "Fase ini aku ke [ruangan terbuka]" atau "aku tidak ke ruangan mana pun". Sumpah dikunci bersama pernyataan dan vote. Pemain diskors juga bersumpah.</p></div>
-        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p><strong>Sumpah jujur</strong> menyebut ruangan kemampuan yang kamu kunci. Memilih orang, atau tidak memakai kemampuan, berarti tidak ke ruangan mana pun.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-lilin-menyala.jpg" alt=""><p><strong>Bersumpah tiap fase.</strong> "Fase ini aku ke [ruangan terbuka]" atau "aku tidak ke ruangan mana pun". Sumpah disimpan bersama pernyataan dan vote, dan boleh diubah sampai fase tutup. Pemain diskors juga bersumpah.</p></div>
+        <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-periksa.jpg" alt=""><p><strong>Sumpah jujur</strong> menyebut ruangan kemampuan yang kamu pilih. Memilih orang, atau tidak memakai kemampuan, berarti tidak ke ruangan mana pun.</p></div>
         <div class="k"><img src="https://crimson.alvinjauhar.com/img/umum/ikon-lilin-padam.jpg" alt=""><p><strong>Sumpah palsu memadamkan lilin.</strong> Semua pemain boleh berbohong, termasuk warga.</p></div>
         </div>
         <details class="rinci">
@@ -333,12 +338,44 @@
         <div class="b"><strong>Tanya NPC soal ruangan</strong>Mulai fase 2, tanya ruangan terbuka fase lalu, misalnya "Ada orang di Ruang Arsip tadi siang?". Jawabannya hanya "ada orang" atau "sepi".</div>
         <div class="b"><strong>Tag @nama</strong>Ketik @ dan nama pemain di diskusi. Namanya diberi warna.</div>
         <div class="b"><strong>Peran di game ini</strong>Lobi menyebut peran yang pasti ada. Peran acak tetap rahasia.</div>
-        <div class="b"><strong>Aksimu sejauh ini</strong>Catatan kemampuan dan vote kamu tiap fase. Hanya kamu yang melihat.</div>
+        <div class="b"><strong>Riwayat</strong>Kejadian publik plus catatan rahasiamu: kemampuan, hasilnya, vote, dan jawaban NPC. Catatan rahasia hanya kamu yang melihat.</div>
         <div class="b"><strong>Layar akhir</strong>Tabel vote tiap fase dan linimasa semua aksi rahasia.</div>
         <div class="b"><strong>Obrolan lobi</strong>Sebelum game mulai, pemain di lobi bisa chat. Pesan hilang saat game dimulai.</div>
         <div class="b"><strong>Kartu hasil</strong>Setelah game selesai, layar akhir bisa jadi satu gambar ringkasan: pengkhianat, momen penentu, linimasa, dan peran semua pemain. Bagikan, unduh, atau salin teksnya ke WA.</div>
-        <div class="b"><strong>Vote skip fase</strong>Semua sudah siap? Usulkan skip. Fase tutup kalau lebih dari separuh pemain setuju. Seri = batal.</div>
+        <div class="b"><strong>Vote skip fase</strong>Semua sudah siap? Usulkan skip. Fase tutup kalau lebih dari separuh pemain setuju. Seri = batal. Fase berikutnya dapat waktu penuh dari saat skip disetujui. Di mode Santai artinya 24 jam.</div>
       </div>
+    </section>
+
+    <section id="baru-versi">
+      <h2 class="label">Yang baru</h2>
+      <div class="baru">
+        <div class="b"><strong>v0.12 <span class="tgl">Cabut Akses dan Racun</span></strong><ul>
+          <li>Pengkhianat punya kemampuan baru, sekali per game: Cabut Akses (Kantor) atau Racun (Kastil). Sabotasenya tetap jalan.</li>
+          <li>Korban langsung tidak bisa vote dan tidak bisa memakai kemampuan sampai fase itu tutup. Ia masih bisa mengobrol, ber-DM, dan ikut tuduhan darurat.</li>
+          <li>Hanya korban yang diberi tahu. Kalau ada yang mengaku jadi korban, pengakuannya bisa jujur atau bohong.</li>
+          <li>Kemampuan ini tidak bisa dipakai di fase terakhir.</li>
+        </ul></div>
+        <div class="b"><strong>v0.11 <span class="tgl">Dari playtest Kantor</span></strong><ul>
+          <li>Petunjuk hanya menyebut ruangan yang terbuka di fase itu.</li>
+          <li>Hitungan "Sisa N pesan" di Diskusi. Batas 30 pesan per fase.</li>
+          <li>Kunci diganti "siap". Pilihan boleh diubah sampai fase tutup.</li>
+          <li>Aksi dan hasil rahasiamu masuk ke Riwayat. Kambing hitam muncul lagi di kartu kemampuan Pengkhianat.</li>
+        </ul></div>
+        <div class="b"><strong>v0.10 <span class="tgl">Tema Sumpah Kastil Ardhen</span></strong><ul>
+          <li>Tema baru: Sumpah Kastil Ardhen. Semua pemain bersumpah ke ruangan mana mereka pergi, boleh bohong.</li>
+          <li>Peran baru Flamekeeper. Ia bisa memeriksa sumpah satu pemain.</li>
+          <li>Nama peran ikut tema di layar akhir dan kartu hasil.</li>
+        </ul></div>
+        <div class="b"><strong>v0.9 <span class="tgl">Obrolan lobi</span></strong><ul>
+          <li>Kotak tulis langsung kosong setelah Kirim.</li>
+        </ul></div>
+        <div class="b"><strong>v0.8 <span class="tgl">Dari playtest 4</span></strong><ul>
+          <li>Petunjuk berawalan "Fase lalu:". Pengkhianat dapat tebakan terakhir: siapa Penyelidik.</li>
+          <li>Pemalsu menang kalau dituduh. DM terbuka setelah game selesai.</li>
+          <li>Kartu "Aksimu sejauh ini" dan daftar peran di lobi.</li>
+        </ul></div>
+      </div>
+      <div class="catatan">Halaman ini sesuai versi game v0.12.</div>
     </section>
 
     <section>
