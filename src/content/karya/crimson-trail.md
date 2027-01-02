@@ -2,17 +2,15 @@
 judul: Crimson Trail
 jenis: software
 urutan: 5
+video: /game/crimson-trail-video
+pratinjau: /game/crimson-trail-pratinjau.jpg
 ringkas: Game social deduction di browser HP untuk 4 sampai 6 teman yang tidak bisa kumpul di satu tempat.
 gambar:
   - file: ./gambar/crimson-lobi.png
-    alt: "Layar depan Crimson Trail: formulir buat lobi dengan pilihan mode Kilat atau Santai"
-  - file: ./gambar/crimson-panduan.png
-    alt: "Halaman cara main Crimson Trail dengan tombol Main sekarang dan unduh buku panduan"
+    alt: "Layar depan Crimson Trail: kolom kode dari host dan formulir buat lobi dengan pilihan mode"
+  - file: ./gambar/crimson-main.png
+    alt: "Fase 1 Crimson Trail di laptop: cerita fase, kemampuan peran, dan diskusi berisi nama rekaan"
 ---
-
-<video id="video" controls playsinline preload="metadata" poster="/game/crimson-trail-video.jpg" width="720" height="1280" style="display:block;width:100%;max-width:340px;height:auto;margin:0 auto 1.5rem;scroll-margin-top:72px" aria-label="Video 30 detik Crimson Trail">
-  <source src="/game/crimson-trail-video.mp4" type="video/mp4">
-</video>
 
 Di game social deduction, satu pemain diam-diam jadi pengkhianat. Pemain lain mencarinya lewat petunjuk dan diskusi. Saya ingin memainkannya bersama teman, tapi kami tidak tinggal di satu tempat dan jadwalnya padat. Game sejenis biasanya menuntut semua orang online di jam yang sama, kadang juga harus install aplikasi dan buat akun.
 

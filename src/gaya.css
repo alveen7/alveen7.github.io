@@ -113,6 +113,9 @@ footer .toko { margin-top: 6px; }
 .isi :is(img, pre, table) { max-width: 100%; overflow-x: auto; }
 .isi table { display: block; }
 .isi img { display: block; height: auto; border-radius: 12px; }
+.isi .video { margin-inline: 0; scroll-margin-top: 80px; text-align: center; }
+.video video { display: block; width: min(100%, 360px); height: auto; margin-inline: auto; border-radius: 12px; background: #000; }
+.video figcaption { margin-top: 10px; font-size: 14px; color: var(--redup); }
 .isi summary { cursor: pointer; font-weight: 600; }
 .isi pre { max-height: 60vh; overflow-y: auto; padding: 20px; border-radius: 16px; background: var(--abu) !important; color: var(--ink) !important; font-size: 14px; line-height: 1.5; white-space: pre-wrap; }
 aside { position: sticky; top: 80px; align-self: start; display: flex; flex-direction: column; gap: 20px; }

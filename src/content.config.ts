@@ -33,6 +33,10 @@ const karya = defineCollection({
       ringkas: z.string(),
       // Nama alat yang berjalan langsung di halaman karya (lihat ALAT di pages/karya).
       alat: z.enum(['kalkulator-pensiun']).optional(),
+      // Alamat video di public/ tanpa ekstensi; butuh .mp4 dan .jpg (sampul). Tampil di atas tangkapan layar.
+      video: z.string().optional(),
+      // Gambar pratinjau link (1200x630) di public/; tanpa ini dipakai gambar umum situs.
+      pratinjau: z.string().optional(),
       gambar: z.array(z.object({ file: image(), alt: z.string() })).min(1),
     }),
 });

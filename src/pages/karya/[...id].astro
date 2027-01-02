@@ -26,7 +26,7 @@ const kelompok = Object.entries(jenisKarya)
   .filter((k) => k.isi.length > 0);
 ---
 {karya ? (
-  <Dasar judul={karya.data.judul} deskripsi={karya.data.ringkas}>
+  <Dasar judul={karya.data.judul} deskripsi={karya.data.ringkas} gambar={karya.data.pratinjau}>
     <article>
       <div class="kepala">
         <p class="label"><a href="/karya/">Karya</a><span>{jenisKarya[karya.data.jenis]}</span></p>
@@ -36,6 +36,12 @@ const kelompok = Object.entries(jenisKarya)
       {karya.data.alat === 'kalkulator-pensiun' && <KalkulatorPensiun />}
       <div class="dua">
         <div class="isi">
+          {karya.data.video && (
+            <figure class="video" id="video">
+              <video controls playsinline preload="metadata" width="720" height="1280" poster={`${karya.data.video}.jpg`} src={`${karya.data.video}.mp4`} aria-label={`Video ${karya.data.judul}`}></video>
+              <figcaption>Video 30 detik. Nyalakan suara.</figcaption>
+            </figure>
+          )}
           {!karya.data.alat && karya.data.gambar.map((g) => <Image src={g.file} alt={g.alt} width={1360} />)}
           <Content />
         </div>
