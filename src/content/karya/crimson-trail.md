@@ -10,6 +10,10 @@ gambar:
     alt: "Halaman cara main Crimson Trail dengan tombol Main sekarang dan unduh buku panduan"
 ---
 
+<video id="video" controls playsinline preload="metadata" poster="/game/crimson-trail-video.jpg" width="720" height="1280" style="display:block;width:100%;max-width:340px;height:auto;margin:0 auto 1.5rem;scroll-margin-top:72px" aria-label="Video 30 detik Crimson Trail">
+  <source src="/game/crimson-trail-video.mp4" type="video/mp4">
+</video>
+
 Di game social deduction, satu pemain diam-diam jadi pengkhianat. Pemain lain mencarinya lewat petunjuk dan diskusi. Saya ingin memainkannya bersama teman, tapi kami tidak tinggal di satu tempat dan jadwalnya padat. Game sejenis biasanya menuntut semua orang online di jam yang sama, kadang juga harus install aplikasi dan buat akun.
 
 Jadi saya buat Crimson Trail. Game ini jalan di browser HP dan gratis. Ga perlu install atau bikin akun. Host membuat lobby, lalu membagikan link di grup WhatsApp. Ada dua mode. Mode Santai berjalan satu fase per hari dengan tenggat jam 21.00. Mode Kilat selesai dalam sehari.
